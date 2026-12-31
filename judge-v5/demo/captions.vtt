@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Three prizes on Stellar testnet. Should the organizer send the last one again?
+
+00:00:04.000 --> 00:00:08.000
+Cutoff A shows only two. The third receipt is outside this window.
+
+00:00:08.000 --> 00:00:11.000
+At cutoff B, the original third payment appears. The replay does not resend.
+
+00:00:11.000 --> 00:00:15.000
+Live check: UNVERIFIED. A failed read is not evidence of nonpayment.
+
+00:00:15.000 --> 00:00:20.000
+In this fictional batch, 60 XLM balances, but only 10 of 12 prizes match.
+
+00:00:20.000 --> 00:00:24.000
+Change the simulated operation reference and its memo.
+
+00:00:24.000 --> 00:00:27.000
+Now all 12 match. The total never changed; the evidence did.
+
+00:00:27.000 --> 00:00:31.000
+The total, the success list and the memo hide different problems.
+
+00:00:31.000 --> 00:00:35.000
+Drop a page: missing evidence is not proof of a missed payment.
+
+00:00:35.000 --> 00:00:39.000
+Edit one planned amount by one stroop: 0.0000001 XLM.
+
+00:00:39.000 --> 00:00:44.000
+DEMO-01: 5.0000001 XLM planned, but only 5.0000000 XLM observed.
+
+00:00:44.000 --> 00:00:46.000
+Export one exception, not the entire list.
+
+00:00:46.000 --> 00:00:48.000
+Check the original receipt. Do not rerun the batch.

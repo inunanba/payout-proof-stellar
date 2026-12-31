@@ -1,0 +1,48 @@
+STAGE A | offline examples and regression suite; not live team evidence
+----------------------------------------------------------------------
+Ran 31 tests in 0.230s
+
+OK
+PAYOUT PROOF   /   FICTIONAL DATA   /   NO CONNECTION OR TRANSFERS
+
+01  As of ledger 4102
+    REVIEW 
+    AWARD-01   MATCHED
+    AWARD-02   MATCHED
+    AWARD-03   NOT_OBSERVED
+
+02  One extra zero
+    UNVERIFIED APPROVAL_MISMATCH
+
+03  Read outage
+    UNVERIFIED SOURCE_UNAVAILABLE
+
+04  Original list, fresh read at ledger 4103
+    RECONCILED 
+    AWARD-01   MATCHED
+    AWARD-02   MATCHED
+    AWARD-03   MATCHED
+
+Re-read the evidence, never resend. Matches are not proof of bank credit.
+----------------------------------------------------------------------
+Ran 27 tests in 0.050s
+
+OK
+ARCHIVED TESTNET EXAMPLE ONLY: ledger 6271699; 30 operations; 29 transactions (27 successful, 2 failed).
+No fresh Horizon read, team-owned transfer, real award, or bank credit was verified by this replay.
+ARCHIVED TEAM TESTNET (NOT LIVE): A: 2/3, B: 3/3
+STAGE B | NEW live GET-only team TESTNET recheck | 2026-12-29T22:12:00+00:00
+Independent questions: Which version? Which operation? Was the read complete?
+  DEMO-01 | 5.0000000 test XLM | 43NYLGME | text:ORBIT-01
+  DEMO-02 | 5.0000000 test XLM | 43NYLGME | id:2026122201
+  DEMO-03 | 1.0000000 test XLM | TSP5A3WF | none:(none)
+Two 5-XLM lines go to the same account. Equal amounts are not interchangeable receipts.
+A @ 6383541 | DEMO-01: MATCH | DEMO-02: MATCH | DEMO-03: NOT YET OBSERVED
+B @ 6383543 | DEMO-01: MATCH | DEMO-02: MATCH | DEMO-03: MATCH
+Coverage (includes failed ops and unrelated operations; six closed ledgers):
+{"6383538":{"asc_pages":[44,0],"desc_pages":[44,0],"operations":44},"6383539":{"asc_pages":[32,0],"desc_pages":[32,0],"operations":32},"6383540":{"asc_pages":[35,0],"desc_pages":[35,0],"operations":35},"6383541":{"asc_pages":[100,20,0],"desc_pages":[100,20,0],"operations":120},"6383542":{"asc_pages":[78,0],"desc_pages":[78,0],"operations":78},"6383543":{"asc_pages":[53,0],"desc_pages":[53,0],"operations":53}}
+DEMO-01: op 27417091237756929 / https://horizon-testnet.stellar.org/transactions/610c61794bb53d6a565d5eb6f206f1985b92c25b986b02f7d63ed5dc8af4f1c6
+DEMO-02: op 27417095532744705 / https://horizon-testnet.stellar.org/transactions/a2bca734e065433aeae9228007389c54cb784d959b032ac02252ebcee03ef93a
+DEMO-03: op 27417104122699777 / https://horizon-testnet.stellar.org/transactions/75e3cbaabb3a153fe8cb7870a70d02d8ac1f910ad9f8d25a522f26ab97caab1c
+Action: all 3 test operations match at B. File this comparison; do not send again.
+As-executed manifest, not proof of advance authorization, real money or exchange credit.

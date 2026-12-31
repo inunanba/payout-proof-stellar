@@ -1,0 +1,124 @@
+[
+  {
+    "suite": "legacy-v1",
+    "command": "python3 -B -m unittest -q test_payout_proof",
+    "exit": 0,
+    "tail": [
+      "----------------------------------------------------------------------",
+      "Ran 31 tests in 1.563s",
+      "",
+      "OK"
+    ]
+  },
+  {
+    "suite": "legacy-team",
+    "command": "python3 -B -m unittest -q test_team_proof",
+    "exit": 0,
+    "tail": [
+      "----------------------------------------------------------------------",
+      "Ran 27 tests in 0.675s",
+      "",
+      "OK"
+    ]
+  },
+  {
+    "suite": "legacy-browser-engine",
+    "command": "node verify-replay.cjs Payout-Proof-Replay.html",
+    "exit": 0,
+    "tail": [
+      "{\"checks\":7,\"sha256\":\"236a87c49bf65459377aba091bf678003f954ef9efbf32cc1c6466a3b31eeb3e\",\"browser\":false,\"liveRead\":false}"
+    ]
+  },
+  {
+    "suite": "legacy-v2",
+    "command": "python3 -B judge-v2/test_demo.py",
+    "exit": 0,
+    "tail": [
+      "test_14_artifact_byte_reproducible (__main__.Demo.test_14_artifact_byte_reproducible) ... ok",
+      "test_15_no_external_transport_or_wallet_surface (__main__.Demo.test_15_no_external_transport_or_wallet_surface) ... ok",
+      "test_16_prior_v1_replay_unaltered (__main__.Demo.test_16_prior_v1_replay_unaltered) ... ok",
+      "test_17_archived_reference_pins_retained (__main__.Demo.test_17_archived_reference_pins_retained) ... ok",
+      "test_18_no_resubmit_in_any_condition (__main__.Demo.test_18_no_resubmit_in_any_condition) ... ok",
+      "test_19_duplicate_event_in_read_fails_closed (__main__.Demo.test_19_duplicate_event_in_read_fails_closed) ... ok",
+      "test_20_wrong_lower_boundary_fails_closed (__main__.Demo.test_20_wrong_lower_boundary_fails_closed) ... ok",
+      "",
+      "----------------------------------------------------------------------",
+      "Ran 20 tests in 0.510s",
+      "",
+      "OK"
+    ]
+  },
+  {
+    "suite": "legacy-v3",
+    "command": "python3 -B judge-v3/test_v3.py",
+    "exit": 0,
+    "tail": [
+      "................................................",
+      "----------------------------------------------------------------------",
+      "Ran 48 tests in 0.179s",
+      "",
+      "OK"
+    ]
+  },
+  {
+    "suite": "legacy-v3-seeded",
+    "command": "python3 -B judge-v3/root_differential.py",
+    "exit": 0,
+    "tail": [
+      "{",
+      "  \"cases\": 256,",
+      "  \"results\": {",
+      "    \"UNVERIFIED\": 124,",
+      "    \"REVIEW\": 132",
+      "  },",
+      "  \"mismatches\": 0,",
+      "  \"seed\": 20261223,",
+      "  \"engine_sha256\": \"f7e2dbd7908990f31c10270c4a7cb23dd29ba69e1fc1fd5930f6864da778b068\"",
+      "}"
+    ]
+  },
+  {
+    "suite": "live-module",
+    "command": "node --test test_live.cjs",
+    "exit": 0,
+    "tail": [
+      "\u2714 fail closed: browser/CORS denied (6.031627ms)",
+      "\u2714 anchor changed between first and last read (14.060253ms)",
+      "\u2714 correct read followed by reset does not reuse previous match (18.729449ms)",
+      "\u2714 timeout returns UNVERIFIED without poisoning archived records (63.7275ms)",
+      "\u2139 tests 49",
+      "\u2139 suites 0",
+      "\u2139 pass 49",
+      "\u2139 fail 0",
+      "\u2139 cancelled 0",
+      "\u2139 skipped 0",
+      "\u2139 todo 0",
+      "\u2139 duration_ms 991.141425"
+    ]
+  },
+  {
+    "suite": "csv-module",
+    "command": "node --test test_csv.cjs",
+    "exit": 0,
+    "tail": [
+      "CSV engine: 16 scenario groups passed (bounds, quoting, typed memos, exact values, checksum, duplicate/unknown identity, conflicting fields, XML/formula as plain data, original A/B, immutable + reproducible exception export).",
+      "\u2714 test_csv.cjs (769.985188ms)",
+      "\u2139 tests 1",
+      "\u2139 suites 0",
+      "\u2139 pass 1",
+      "\u2139 fail 0",
+      "\u2139 cancelled 0",
+      "\u2139 skipped 0",
+      "\u2139 todo 0",
+      "\u2139 duration_ms 808.983669"
+    ]
+  },
+  {
+    "suite": "csv-seeded",
+    "command": "python3 -B test_csv_parity.py",
+    "exit": 0,
+    "tail": [
+      "260 seeded canonical manifest/checkpoint cases; 780 row verdicts and all operation locators matched original Python evaluation: {'MATCHED': 188, 'NOT_OBSERVED': 130, 'MISMATCH': 462}. Original archive and journal pins verified; no live requests."
+    ]
+  }
+]

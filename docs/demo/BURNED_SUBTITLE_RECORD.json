@@ -1,0 +1,77 @@
+[
+  {
+    "i": 1,
+    "rendered_lines": "Our test spreadsheet lists three awards. Two are five lumens each and go to the same\naccount.",
+    "text_sha256": "7300e571464f170bcfc98406e1ca9e90c0c0f3da9c35943d6ef69193c0eb2c42"
+  },
+  {
+    "i": 2,
+    "rendered_lines": "An amount alone cannot tell the reviewer which payment belongs to which award.",
+    "text_sha256": "b075dedebe949030fbb6430905641d128959f236898d32d5487be96e9c71ae78"
+  },
+  {
+    "i": 3,
+    "rendered_lines": "At the first saved ledger cutoff, the public history contains two matching awards.",
+    "text_sha256": "2a2bad5624bc9acdff843044df64d1db7c1302379cf557e5c31015808cb3f0e6"
+  },
+  {
+    "i": 4,
+    "rendered_lines": "Move to a later ledger. The third appears, without sending anything again.",
+    "text_sha256": "8eec772867f548533ef59d0ca564df262e9f68905cd58b35e0bdafa6b6121585"
+  },
+  {
+    "i": 5,
+    "rendered_lines": "The reviewer loads a spreadsheet into Payout Proof on their own computer. Only public\naccount and search parameters go to Horizon.",
+    "text_sha256": "f457b4b41fa8d73ba114f4cce323f7313e99252eb9c0884b5f2737e3a35ba6e6"
+  },
+  {
+    "i": 6,
+    "rendered_lines": "Horizon is Stellar's public history service. On this read-only check, all three rows match\ntheir own payment operation.",
+    "text_sha256": "1e482e64fed5d29f98fb69b448e624c33482f6099e22ee64cf0811435875646f"
+  },
+  {
+    "i": 7,
+    "rendered_lines": "Save the report so a colleague can inspect each payment reference and the history the\napp checked.",
+    "text_sha256": "c6f59e64e0edec4e6d40d58babceaa3be61d42edef20bf2d239aab353065088b"
+  },
+  {
+    "i": 8,
+    "rendered_lines": "Next we read existing public Testnet records from other users, including USDC and a\nseparate test token. We did not issue them.",
+    "text_sha256": "6fc305d96ce2883e5e95d9dbb28cc899840513a014ea44a160b0a61edbbbf6c5"
+  },
+  {
+    "i": 9,
+    "rendered_lines": "A token name alone is not enough. We only accept this custom token with its explicitly\napproved issuer.",
+    "text_sha256": "a5e84c579f3d855016c0e236b3c5be2c4941aed4698209f8f089a6079cf739e5"
+  },
+  {
+    "i": 10,
+    "rendered_lines": "For a shared classic account, we check the recipient number and issuer. In these cases,\nan unexpected issuer prevents a match.",
+    "text_sha256": "09765f597910e65052e104dcd2d844b00b9af70c9c85d57e98f6c3fd8adaa155"
+  },
+  {
+    "i": 11,
+    "rendered_lines": "A contract credit can carry a routing number. Only the recorded route matches. This is a\ncredit effect, not a full payout receipt.",
+    "text_sha256": "ca8ca77bbae311a37a6a5a653202e6f31e53e1d9a4cd5372d26c9fd08349bb60"
+  },
+  {
+    "i": 12,
+    "rendered_lines": "A failed transaction proves that attempt failed. It does not tell us whether another\nattempt succeeded.",
+    "text_sha256": "70e53f8ceb13869dfe8bc313b293bdf2d61c776f2e708917befb0d14cd3fdd10"
+  },
+  {
+    "i": 13,
+    "rendered_lines": "Now try a fictional example. Twelve awards total sixty lumens, yet only ten have matching\nreferences.",
+    "text_sha256": "dcd0e1e271d04ea2259e8dc1dfa15c84093a7cd7f45e636574a5edd758a20c0d"
+  },
+  {
+    "i": 14,
+    "rendered_lines": "Correct the reference and memo in the simulation. The total stays sixty, but all twelve\nnow match.",
+    "text_sha256": "318c0443f3380f8cefe87ae8b3b151dad337482bd667db425e897aff87958395"
+  },
+  {
+    "i": 15,
+    "rendered_lines": "Payout Proof reads evidence and never sends funds. Check the receipt before deciding\nwhat to do.",
+    "text_sha256": "08a6cfdd87f016dcc88c9f1ff4daf7a71c7150eaa0ab26498d2cf3eb815e91d1"
+  }
+]

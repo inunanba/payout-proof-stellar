@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.167 --> 00:00:05.577
+Our test spreadsheet lists three awards. Two are five lumens each and go to the same account.
+
+2
+00:00:06.083 --> 00:00:10.163
+An amount alone cannot tell the reviewer which payment belongs to which award.
+
+3
+00:00:10.667 --> 00:00:15.637
+At the first saved ledger cutoff, the public history contains two matching awards.
+
+4
+00:00:16.167 --> 00:00:20.297
+Move to a later ledger. The third appears, without sending anything again.
+
+5
+00:00:20.833 --> 00:00:28.213
+The reviewer loads a spreadsheet into Payout Proof on their own computer. Only public account and search parameters go to Horizon.
+
+6
+00:00:28.750 --> 00:00:35.440
+Horizon is Stellar's public history service. On this read-only check, all three rows match their own payment operation.
+
+7
+00:00:35.958 --> 00:00:41.428
+Save the report so a colleague can inspect each payment reference and the history the app checked.
+
+8
+00:00:41.958 --> 00:00:49.648
+Next we read existing public Testnet records from other users, including USDC and a separate test token. We did not issue them.
+
+9
+00:00:50.167 --> 00:00:56.027
+A token name alone is not enough. We only accept this custom token with its explicitly approved issuer.
+
+10
+00:00:56.542 --> 00:01:04.182
+For a shared classic account, we check the recipient number and issuer. In these cases, an unexpected issuer prevents a match.
+
+11
+00:01:04.708 --> 00:01:12.158
+A contract credit can carry a routing number. Only the recorded route matches. This is a credit effect, not a full payout receipt.
+
+12
+00:01:12.667 --> 00:01:18.367
+A failed transaction proves that attempt failed. It does not tell us whether another attempt succeeded.
+
+13
+00:01:18.875 --> 00:01:25.435
+Now try a fictional example. Twelve awards total sixty lumens, yet only ten have matching references.
+
+14
+00:01:25.958 --> 00:01:31.858
+Correct the reference and memo in the simulation. The total stays sixty, but all twelve now match.
+
+15
+00:01:32.375 --> 00:01:37.545
+Payout Proof reads evidence and never sends funds. Check the receipt before deciding what to do.

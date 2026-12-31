@@ -1,0 +1,45 @@
+{
+  "video_sha256": "ddaeca45053a985deeef31b49f4bfea105d809529d4567bc6bda802637c19f63",
+  "frames_decoded": 384,
+  "duration_s": 48,
+  "min_browser_plane_luma_sd": 58.7,
+  "all_source_pins_match": true,
+  "checked_storyboard_frames": 8,
+  "chapters": [
+    {
+      "seconds": [
+        0,
+        8
+      ],
+      "frames_with_visible_browser_area_change": 6
+    },
+    {
+      "seconds": [
+        8,
+        15
+      ],
+      "frames_with_visible_browser_area_change": 8
+    },
+    {
+      "seconds": [
+        15,
+        27
+      ],
+      "frames_with_visible_browser_area_change": 19
+    },
+    {
+      "seconds": [
+        27,
+        35
+      ],
+      "frames_with_visible_browser_area_change": 4
+    },
+    {
+      "seconds": [
+        35,
+        48
+      ],
+      "frames_with_visible_browser_area_change": 18
+    }
+  ]
+}

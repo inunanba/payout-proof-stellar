@@ -1,0 +1,71 @@
+{
+  "format": "payout-proof-film/v2",
+  "edited_seconds": 60,
+  "unpublished": true,
+  "video_sha256": "baa85bd0a65a91445dfe270341c689258e072c4dcdd284b34ce924e879e254a7",
+  "bytes": 1244860,
+  "source_browser_cut_sha256": "d3c985feb822d2ecae951c0912bc72b5653f435c7d68e6e2a6d5689f9a8dfcb4",
+  "frame_check": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "nb_frames": "480"
+      }
+    ],
+    "format": {
+      "duration": "60.000000"
+    }
+  },
+  "frames_decoded": 480,
+  "continuous_caption_cues": 15,
+  "browser_footage_sections": [
+    {
+      "seconds": [
+        0,
+        8
+      ],
+      "visibleChanges": 6
+    },
+    {
+      "seconds": [
+        8,
+        15
+      ],
+      "visibleChanges": 7
+    },
+    {
+      "seconds": [
+        27,
+        39
+      ],
+      "visibleChanges": 19
+    },
+    {
+      "seconds": [
+        39,
+        47
+      ],
+      "visibleChanges": 4
+    },
+    {
+      "seconds": [
+        47,
+        60
+      ],
+      "visibleChanges": 18
+    }
+  ],
+  "browser_live": "UNVERIFIED in this recording",
+  "cli_exit": 0,
+  "cli_evidence": "6 ledgers, 362 operations, 2/3 at A, 3/3 at B",
+  "cli_transcript_sha256": "7b4641518b04e70fbd61969bc73b380bcff130ae2e4d27b6f90ee4a313cadca4",
+  "captions_sha256": "1663e984afbee18207f8a364f0a71cb9712bc6b5e6b611c4c61581a42896cb89",
+  "screenshot_sha256": "3a9ccd68d4783a87bb5065839c41a4bfa3ec069b09d291451af0216923ccd099",
+  "screenshot_source": "Actual judge-v5/index.html, archive cutoff A; Chromium 159.0.8154.112, 1280x800.",
+  "no_audio": true,
+  "cli_scene": "Verbatim stdout excerpt, rendered separately from the browser footage; not a screen recording of a successful browser request."
+}

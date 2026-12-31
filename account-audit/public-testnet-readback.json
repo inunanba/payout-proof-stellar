@@ -1,0 +1,360 @@
+{
+  "network": "STELLAR_TESTNET",
+  "mode": "LIVE_PINNED_READ_ONLY_PUBLIC_WITNESSES",
+  "checked_at": "2026-12-29T22:58:01.585597+00:00",
+  "cases": [
+    {
+      "id": "USDC-01",
+      "title": "Official Testnet USDC \u00b7 exact positive",
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "amount": "1.9999999"
+      },
+      "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+      "declared": [
+        "MATCHED"
+      ],
+      "coverage": {
+        "pages_read": 2,
+        "records_scanned": 1,
+        "unreadable_payments": 0,
+        "head": "27948859728625665",
+        "tail": "27948859728625665",
+        "retained_history_end": false,
+        "stop": "PINNED_LOCATOR_READ",
+        "scope": "Exact operation and parent only; no history census."
+      },
+      "results": [
+        {
+          "line": "USDC-01",
+          "csv_row": 1,
+          "state": "MATCHED",
+          "reason": "EXACT_LOCATOR_AND_TERMS",
+          "operation_id": "27948859728625665",
+          "transaction_hash": "041303a50279e4b82ab2882c6f35486c9537eaf5042128a009e2291c7a40c361",
+          "ledger": 6507351
+        }
+      ],
+      "observed": {
+        "code": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "units": "19999999",
+        "dest": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "ledger": 6507351,
+        "ok": true,
+        "src": "GCNY72J2XWJKNS2U776BXK2MYRO5Z6FCTGVPYXCBHFJCHAPRBAYPGAAL",
+        "op": "27948859728625665",
+        "tx": "041303a50279e4b82ab2882c6f35486c9537eaf5042128a009e2291c7a40c361",
+        "tx_result": null
+      }
+    },
+    {
+      "id": "FAIL-01",
+      "title": "Official Testnet USDC \u00b7 failed attempt",
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "amount": "20.0000000"
+      },
+      "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+      "declared": [
+        "FAILED_TX"
+      ],
+      "coverage": {
+        "pages_read": 2,
+        "records_scanned": 1,
+        "unreadable_payments": 0,
+        "head": "27362884455518209",
+        "tail": "27362884455518209",
+        "retained_history_end": false,
+        "stop": "PINNED_LOCATOR_READ",
+        "scope": "Exact operation and parent only; no history census."
+      },
+      "results": [
+        {
+          "line": "FAIL-01",
+          "csv_row": 1,
+          "state": "FAILED_TX",
+          "reason": "FAILED_PARENT_NO_OPERATIONS_APPLIED",
+          "operation_id": "27362884455518209",
+          "transaction_hash": "8cd17012b7661959f4f463d3655da2dab15c8511c6cf53e88ace3ded6a48632a",
+          "ledger": 6370918,
+          "next_check": "Read the failed transaction result; no operation-level cause was proven. Check corrected intent; do not automatically resend.",
+          "observed_parent_result": "txFEE_BUMP_INNER_FAILED",
+          "parent_explanation": "The inner transaction failed; do not infer an individual payment error."
+        }
+      ],
+      "observed": {
+        "code": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "units": "200000000",
+        "dest": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "ledger": 6370918,
+        "ok": false,
+        "src": "GAYF33NNNMI2Z6VNRFXQ64D4E4SF77PM46NW3ZUZEEU5X7FCHAZCMHKU",
+        "op": "27362884455518209",
+        "tx": "8cd17012b7661959f4f463d3655da2dab15c8511c6cf53e88ace3ded6a48632a",
+        "tx_result": "txFEE_BUMP_INNER_FAILED"
+      }
+    },
+    {
+      "id": "MUX-01",
+      "title": "M recipient \u00b7 correct routing, unexpected USDC issuer",
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6KICU",
+        "amount": "260.6100000"
+      },
+      "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+      "declared": [
+        "MISMATCH"
+      ],
+      "coverage": {
+        "pages_read": 2,
+        "records_scanned": 1,
+        "unreadable_payments": 0,
+        "head": "27969733269692417",
+        "tail": "27969733269692417",
+        "retained_history_end": false,
+        "stop": "PINNED_LOCATOR_READ",
+        "scope": "Exact operation and parent only; no history census."
+      },
+      "results": [
+        {
+          "line": "MUX-01",
+          "csv_row": 1,
+          "state": "MISMATCH",
+          "reason": "REFERENCE_FOUND_BUT_TERMS_DIVERGE",
+          "differing_fields": [
+            "issuer"
+          ],
+          "operation_id": "27969733269692417",
+          "transaction_hash": "ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49"
+        }
+      ],
+      "observed": {
+        "code": "USDC",
+        "issuer": "GCZC3VUBR5SJSBTC5LNOBCL6YXEHORPVN3NWYT4MSBTJJ25VYM2X66YU",
+        "units": "2606100000",
+        "dest": "MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6KICU",
+        "ledger": 6512211,
+        "ok": true,
+        "src": "GBBWXIK6RYUFQ4RBPUK2R3EOJILWD3TXABFDUPGMOSU27TLKC2EFH6I4",
+        "op": "27969733269692417",
+        "tx": "ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49",
+        "tx_result": null
+      }
+    },
+    {
+      "id": "MUX-02",
+      "title": "M recipient \u00b7 different ID and unexpected issuer",
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6OYTU",
+        "amount": "260.6100000"
+      },
+      "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+      "declared": [
+        "MISMATCH"
+      ],
+      "coverage": {
+        "pages_read": 2,
+        "records_scanned": 1,
+        "unreadable_payments": 0,
+        "head": "27969733269692417",
+        "tail": "27969733269692417",
+        "retained_history_end": false,
+        "stop": "PINNED_LOCATOR_READ",
+        "scope": "Exact operation and parent only; no history census."
+      },
+      "results": [
+        {
+          "line": "MUX-02",
+          "csv_row": 1,
+          "state": "MISMATCH",
+          "reason": "REFERENCE_FOUND_BUT_TERMS_DIVERGE",
+          "differing_fields": [
+            "dest",
+            "issuer"
+          ],
+          "operation_id": "27969733269692417",
+          "transaction_hash": "ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49"
+        }
+      ],
+      "observed": {
+        "code": "USDC",
+        "issuer": "GCZC3VUBR5SJSBTC5LNOBCL6YXEHORPVN3NWYT4MSBTJJ25VYM2X66YU",
+        "units": "2606100000",
+        "dest": "MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6KICU",
+        "ledger": 6512211,
+        "ok": true,
+        "src": "GBBWXIK6RYUFQ4RBPUK2R3EOJILWD3TXABFDUPGMOSU27TLKC2EFH6I4",
+        "op": "27969733269692417",
+        "tx": "ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49",
+        "tx_result": null
+      }
+    },
+    {
+      "id": "TOKEN-01",
+      "title": "Custom Testnet TOKEN \u00b7 explicitly allowlisted pair",
+      "intended": {
+        "asset": "TOKEN",
+        "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "destination": "GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2",
+        "amount": "100.0000000"
+      },
+      "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+      "declared": [
+        "MATCHED"
+      ],
+      "coverage": {
+        "pages_read": 2,
+        "records_scanned": 1,
+        "unreadable_payments": 0,
+        "head": "27969952313008133",
+        "tail": "27969952313008133",
+        "retained_history_end": false,
+        "stop": "PINNED_LOCATOR_READ",
+        "scope": "Exact operation and parent only; no history census."
+      },
+      "results": [
+        {
+          "line": "TOKEN-01",
+          "csv_row": 1,
+          "state": "MATCHED",
+          "reason": "EXACT_LOCATOR_AND_TERMS",
+          "operation_id": "27969952313008133",
+          "transaction_hash": "eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+          "ledger": 6512262
+        }
+      ],
+      "observed": {
+        "code": "TOKEN",
+        "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "units": "1000000000",
+        "dest": "GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2",
+        "ledger": 6512262,
+        "ok": true,
+        "src": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "op": "27969952313008133",
+        "tx": "eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+        "tx_result": null
+      }
+    },
+    {
+      "id": "TOKEN-02",
+      "title": "Custom Testnet TOKEN \u00b7 default policy refuses unlisted pair",
+      "intended": {
+        "asset": "TOKEN",
+        "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "destination": "GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2",
+        "amount": "100.0000000"
+      },
+      "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+      "declared": [
+        "UNVERIFIED"
+      ],
+      "coverage": {
+        "pages_read": 2,
+        "records_scanned": 1,
+        "unreadable_payments": 0,
+        "head": "27969952313008133",
+        "tail": "27969952313008133",
+        "retained_history_end": false,
+        "stop": "PINNED_LOCATOR_READ",
+        "scope": "Exact operation and parent only; no history census."
+      },
+      "results": [
+        {
+          "line": "TOKEN-02",
+          "csv_row": 1,
+          "state": "UNVERIFIED",
+          "reason": "UNSUPPORTED_ASSET_OR_ISSUER"
+        }
+      ],
+      "observed": {
+        "code": "TOKEN",
+        "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "units": "1000000000",
+        "dest": "GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2",
+        "ledger": 6512262,
+        "ok": true,
+        "src": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "op": "27969952313008133",
+        "tx": "eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+        "tx_result": null
+      }
+    }
+  ],
+  "cap84": {
+    "title": "Protocol 30 Bell \u00b7 contract credit",
+    "provenance": "EXISTING_PUBLIC_TESTNET_NOT_TEAM_ISSUED",
+    "coverage": {
+      "scope": "Exact operation and parent; up to 3\u00d750 operation effects",
+      "pages": 2,
+      "complete": true
+    },
+    "exact": {
+      "state": "CONTRACT_CREDIT_MATCH",
+      "differences": [],
+      "recipient_w": "WAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUIAAAAAAAAAIP6ZI2Y",
+      "muxed_id": "69622",
+      "recipient_contract": "CAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUINKB",
+      "debit_contract": "CBKKEXUYGZJB6A6UIUE3WEUKCETGSIF6NCH4277Q2NTEHONMHULPEMVD",
+      "asset": "USDC",
+      "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+      "amount": "240.0000000",
+      "ledger": 6512209,
+      "operation_id": "27969724679802881",
+      "transaction_hash": "5eafe973048d1d467faa00eabb6fe77b2fe608c284b07a3c3a6140f745f152eb",
+      "effect_id": "0027969724679802881-0000000002",
+      "debit_effect_id": "0027969724679802881-0000000001",
+      "meaning": "Scope: observed contract debit and W-address credit effects. Does not establish a virtual account balance or application-level settlement."
+    },
+    "different_route": {
+      "state": "CONTRACT_CREDIT_MISMATCH",
+      "differences": [
+        "recipient_w"
+      ],
+      "recipient_w": "WAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUIAAAAAAAAAIP6ZI2Y",
+      "muxed_id": "69622",
+      "recipient_contract": "CAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUINKB",
+      "debit_contract": "CBKKEXUYGZJB6A6UIUE3WEUKCETGSIF6NCH4277Q2NTEHONMHULPEMVD",
+      "asset": "USDC",
+      "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+      "amount": "240.0000000",
+      "ledger": 6512209,
+      "operation_id": "27969724679802881",
+      "transaction_hash": "5eafe973048d1d467faa00eabb6fe77b2fe608c284b07a3c3a6140f745f152eb",
+      "effect_id": "0027969724679802881-0000000002",
+      "debit_effect_id": "0027969724679802881-0000000001",
+      "meaning": "Scope: observed contract debit and W-address credit effects. Does not establish a virtual account balance or application-level settlement."
+    },
+    "different_asset": {
+      "state": "CONTRACT_CREDIT_MISMATCH",
+      "differences": [
+        "asset_or_issuer"
+      ],
+      "recipient_w": "WAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUIAAAAAAAAAIP6ZI2Y",
+      "muxed_id": "69622",
+      "recipient_contract": "CAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUINKB",
+      "debit_contract": "CBKKEXUYGZJB6A6UIUE3WEUKCETGSIF6NCH4277Q2NTEHONMHULPEMVD",
+      "asset": "USDC",
+      "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+      "amount": "240.0000000",
+      "ledger": 6512209,
+      "operation_id": "27969724679802881",
+      "transaction_hash": "5eafe973048d1d467faa00eabb6fe77b2fe608c284b07a3c3a6140f745f152eb",
+      "effect_id": "0027969724679802881-0000000002",
+      "debit_effect_id": "0027969724679802881-0000000001",
+      "meaning": "Scope: observed contract debit and W-address credit effects. Does not establish a virtual account balance or application-level settlement."
+    }
+  },
+  "limits": "As-observed evidence; not a prior-approved plan or a record of team cash. No issuance, send, signing or resend. Missing evidence never means unpaid.",
+  "display_note": "Only scope wording has been clarified in this copy; live findings, locators, amounts and timestamps were preserved. Original live command output SHA256: 72a624d50b13b92758c55e3928f086bf59e5e2f1af51d5139a03a9c4a20959a8"
+}

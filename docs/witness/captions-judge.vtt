@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+A prize organizer sends three awards and needs to verify each payment.
+
+00:00:05.000 --> 00:00:11.000
+Choose a sample CSV in the Stellar Disbursement Platform payment-export format.
+
+00:00:11.000 --> 00:00:16.000
+Our local tool checks the sender’s public Testnet payments. The spreadsheet stays here.
+
+00:00:16.000 --> 00:00:23.000
+All three rows match. Each has its own payment operation in the public record.
+
+00:00:23.000 --> 00:00:29.000
+Save a report showing the matched payments and the history checked.

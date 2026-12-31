@@ -1,0 +1,73 @@
+{
+  "html_sha256": "53b8e3574c9974f647825ad984600ac2314b9bc6a14b7ea6b9c10ddfabb0c78f",
+  "readback_sha256": "72a624d50b13b92758c55e3928f086bf59e5e2f1af51d5139a03a9c4a20959a8",
+  "mode": "Recorded independently verified public Testnet readback, not a dynamic API or new payment",
+  "screens": {
+    "ext-intro": {
+      "txt": "Evidence beyond XLM.",
+      "sha256": "cef26997a6a868cc55bbd974fb053c5c9dc095e44e58f95d80e26520c1e01ea0",
+      "dimensions": [
+        1534,
+        95
+      ]
+    },
+    "ext-usdc": {
+      "txt": "USDC-01MATCHED Official Testnet USDC \u00b7 exact positive Exact amount, source, destination and official Testnet issuer. Expected amount 1.9999999 USDC Observation exact locator and terms Operation 27948859728625665 Transaction 041303a50279e4b82ab2882c6f35486c9537eaf5042128a009e2291c7a40c361",
+      "sha256": "e72323f96ae8b3261e215b5adc21a9f056ed05485c3d73df552200c4e97a9a44",
+      "dimensions": [
+        497,
+        766
+      ]
+    },
+    "ext-token": {
+      "txt": "TOKEN-01MATCHED Custom Testnet TOKEN \u00b7 explicitly allowlisted pair A non-USDC test asset was accepted only for the explicitly allowed code/issuer pair. Expected amount 100.0000000 TOKEN Observation exact locator and terms Operation 27969952313008133 Transaction eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+      "sha256": "13149f385019d52763d48fc89128adb7e64e5b807de85d70587840f9232f89af",
+      "dimensions": [
+        498,
+        727
+      ]
+    },
+    "ext-token-refused": {
+      "txt": "TOKEN-02UNVERIFIED Custom Testnet TOKEN \u00b7 default policy refuses unlisted pair The same asset stays unverified under the default policy. Expected amount 100.0000000 TOKEN Observation unsupported asset or issuer Operation 27969952313008133 Transaction eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+      "sha256": "ae3eceeb81932eb2a36695b77fc12c588a36d3ccc3d73e07ae2d226fdee2d587",
+      "dimensions": [
+        497,
+        727
+      ]
+    },
+    "ext-failed": {
+      "txt": "FAIL-01FAILED TX Official Testnet USDC \u00b7 failed attempt Attempt was recorded in a failed parent. No automatic retry. Expected amount 20.0000000 USDC Observation failed parent no operations applied Parent result txFEE_BUMP_INNER_FAILED Operation 27362884455518209 Transaction 8cd17012b7661959f4f463d3655da2dab15c8511c6cf53e88ace3ded6a48632a",
+      "sha256": "19cc2136f7ea589398f6a8c01325fd530c2444f49cf8fbc4936895bae52ff9d2",
+      "dimensions": [
+        498,
+        766
+      ]
+    },
+    "ext-w": {
+      "txt": "NOVEMBER 2026 \u00b7 PROTOCOL 30 BELL / CAP-84 One contract, many recipients. CONTRACT CREDIT MATCH Observed a debit and a corresponding credit of 240.0000000 USDC with the official Testnet issuer. The destination includes a multiplexed contract ID, not just a shared balance. Actual recipient ID 69622 CONTRACT CREDIT MATCH One-bit different requested ID 69623 CONTRACT CREDIT MISMATCH Both routes have the same underlying C contract. The wrong ID is not accepted. This establishes observed debit and credit effects only; it does not establish a virtual account balance or app-level payout completion. Evidence locators and exact terms",
+      "sha256": "1a702cc54443659862fb7f834ba9a05fc571dc8dcbcde0f01442e000481654d0",
+      "dimensions": [
+        1534,
+        622
+      ]
+    },
+    "ext-mux": {
+      "txt": "MUX-01MISMATCH M recipient \u00b7 correct routing, unexpected USDC issuer The recipient matches, but USDC is from a different issuer. Expected amount 260.6100000 USDC Observation reference found but terms diverge Differences issuer Operation 27969733269692417 Transaction ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49",
+      "sha256": "e17d232c6567780317beba58299636b9a281411e8e65f420dcbf7a364211ab7c",
+      "dimensions": [
+        497,
+        766
+      ]
+    },
+    "ext-mux-wrong": {
+      "txt": "MUX-02MISMATCH M recipient \u00b7 different ID and unexpected issuer Same base account, different multiplexed ID; issuer also differs. Expected amount 260.6100000 USDC Observation reference found but terms diverge Differences dest, issuer Operation 27969733269692417 Transaction ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49",
+      "sha256": "da6fb9d560f70633d65c0e1a9330601405b1cfaabd29569674f94dd9970b1084",
+      "dimensions": [
+        497,
+        727
+      ]
+    }
+  },
+  "errors": [],
+  "external": []
+}

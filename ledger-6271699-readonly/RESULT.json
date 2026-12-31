@@ -1,0 +1,159 @@
+{
+  "ledger": 6271699,
+  "hash": "361e323fce99f91800905361a2f88af82d47fce21e92c618f7e47b3604f6454c",
+  "counts": {
+    "operation_count": 27,
+    "tx_set_operation_count": 30,
+    "successful_transaction_count": 27,
+    "failed_transaction_count": 2
+  },
+  "operations_asc": 30,
+  "operations_desc": 30,
+  "transactions": 29,
+  "asc_pages": [
+    {
+      "cursor": null,
+      "count": 2,
+      "digest": "3cdc98696d13d4e4dfcab94e977c956d20109a3dd3b1864afa99d2197655ec3f"
+    },
+    {
+      "cursor": "26936742095364097",
+      "count": 2,
+      "digest": "ffac6a86f110c7543251622e4bd4e83b12546ecac760ca3a6826cac71f56de29"
+    },
+    {
+      "cursor": "26936742095372289",
+      "count": 2,
+      "digest": "e4c2bf31f5d93eef8936c745d575b2c4b30d464f2cfc926546809df7c84da5d5"
+    },
+    {
+      "cursor": "26936742095376386",
+      "count": 2,
+      "digest": "c455cc6c802c13e3dfc8b50afb120f6cce7061e36d56d3f67e6da18a85aa51e2"
+    },
+    {
+      "cursor": "26936742095384577",
+      "count": 2,
+      "digest": "df96dfa80d48aabd62cbe65141002c41035e49c90e441ffe765e420f4162acc0"
+    },
+    {
+      "cursor": "26936742095392769",
+      "count": 2,
+      "digest": "1233fa30624e4998a43c771b8a863fbaec900a53d7362cc9558129aa6ecd1fdb"
+    },
+    {
+      "cursor": "26936742095400961",
+      "count": 2,
+      "digest": "84888ea40ce16bed5f636f8e7c54f967e787b1eb4866f0a0af248f8edead82cd"
+    },
+    {
+      "cursor": "26936742095409153",
+      "count": 2,
+      "digest": "d99dc09f3a151daa107f9734c57b4a0a236d10ffe52d2505b0e1feafa91bb051"
+    },
+    {
+      "cursor": "26936742095417345",
+      "count": 2,
+      "digest": "deb176b7892bac279ae647c4510741ee33da61033ce690829e73285a81a29002"
+    },
+    {
+      "cursor": "26936742095425537",
+      "count": 2,
+      "digest": "a565357330279b4555d95bd9f60c1083b0cce147419fc6a5b06ea469d66a3037"
+    },
+    {
+      "cursor": "26936742095433729",
+      "count": 2,
+      "digest": "615c6ae775e81974760f1f8a1a19ec28baac97777bb49d7ddfe6cdab19d002ab"
+    },
+    {
+      "cursor": "26936742095441921",
+      "count": 2,
+      "digest": "802e9d6d8438304001682679e855d7a60fc2ff719d6cfe702ada2eab69c251da"
+    },
+    {
+      "cursor": "26936742095450113",
+      "count": 2,
+      "digest": "bc29a8c735bcd7162e3827a7e2260770f1e09b4a02b7f169f01231547f8cfa53"
+    },
+    {
+      "cursor": "26936742095458305",
+      "count": 2,
+      "digest": "8a97f63606f3596095ea86bc51f5caff1d9a38484d34b5b6a79205b120a426c9"
+    },
+    {
+      "cursor": "26936742095466497",
+      "count": 2,
+      "digest": "55f51f989093aab56263996a3d709c01fed620336aa055e319ca4db0b617516f"
+    },
+    {
+      "cursor": "26936742095474689",
+      "count": 0,
+      "digest": "76cac60330dacfc906ef80d03a1843b803af05c8a593cbccc9826be3c59e18f3"
+    }
+  ],
+  "desc_pages": [
+    {
+      "cursor": null,
+      "count": 7,
+      "digest": "6893187ec2209898cd50151cae6df5aedb29318b8556d62e21f168ef18256aa5"
+    },
+    {
+      "cursor": "26936742095450113",
+      "count": 7,
+      "digest": "027eb925b9520405078ab9a9263f52df410c79ba86f4ef3b06cc75d488da93fa"
+    },
+    {
+      "cursor": "26936742095421441",
+      "count": 7,
+      "digest": "247e0a7d65ec8f64853bd8953337b6531d3d2408d660385369a12cdbb8c6674c"
+    },
+    {
+      "cursor": "26936742095392769",
+      "count": 7,
+      "digest": "bb2462f47031c97727067923d53f627b98290550bb503825dc0fa7836a68d79a"
+    },
+    {
+      "cursor": "26936742095368193",
+      "count": 2,
+      "digest": "9c7794bb72a42630322acd9e330e25ddc877ab6243311df216cfec146ff7aba1"
+    },
+    {
+      "cursor": "26936742095360001",
+      "count": 0,
+      "digest": "b42c14513a9d3d292949c3c8946d48083ed76db2e9e1f46ae1ffacb7ec9b3f49"
+    }
+  ],
+  "transaction_pages": [
+    {
+      "cursor": null,
+      "count": 11,
+      "digest": "bae31baec68967e8e24b6c330b543b4774155a3132cbb8aa964aae52c5baae31"
+    },
+    {
+      "cursor": "26936742095400960",
+      "count": 11,
+      "digest": "adc89774bebf9b0bd880b5ae23425311d27c09625409b980e4751ff3a2ae387f"
+    },
+    {
+      "cursor": "26936742095446016",
+      "count": 7,
+      "digest": "a2dd8c74c2248c47a858a31f62f0a8ec0f337345bcdd6cb6d024c25867a34006"
+    },
+    {
+      "cursor": "26936742095474688",
+      "count": 0,
+      "digest": "4edf64df899c190e2deb4f7259c27ed1eb7187cb247c36e081a35c373c46fa75"
+    }
+  ],
+  "checks": {
+    "same_hash": true,
+    "operation_totals": true,
+    "parents_in_scope": true,
+    "tx_totals": true,
+    "both_id_sets_match": true,
+    "known_operation": true
+  },
+  "known_removed_copy_detected": true,
+  "status": "COMPLETE_FOR_THIS_LEDGER"
+}

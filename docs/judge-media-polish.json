@@ -1,0 +1,33 @@
+{
+  "format": "judge-caption-edit-v1",
+  "clips": [
+    {
+      "source": "docs/witness/one-csv.mp4",
+      "source_sha256": "29f1bfebf96114cb644007ca373e5d2a669c0d56c3161b2afa108e30eb129a68",
+      "output": "docs/witness/one-csv-judge.mp4",
+      "sha256": "77281957c42cad4b1a7b07cfb0deef49d939099405ba92a30af488e842dd6b17",
+      "captions": "docs/witness/captions-judge.vtt",
+      "captions_sha256": "f9648c7294148c3d0922e838368bc8aa92c0c4df423634ab9a25bd274ecfb863",
+      "duration_seconds": 29,
+      "continuous_cues": 5,
+      "decoded_frames": 232,
+      "min_in_frame_luma_stddev": 16.963,
+      "max_mean_luma_pixel_error_of_original_ui_plane_scaled_320x150": 0.948,
+      "description": "Only the existing bottom editorial caption area is redrawn. No product result, screen, network check, waiting-time edit, or user action is changed. No audio."
+    },
+    {
+      "source": "docs/demo/payout-proof.mp4",
+      "source_sha256": "baa85bd0a65a91445dfe270341c689258e072c4dcdd284b34ce924e879e254a7",
+      "output": "docs/demo/payout-proof-judge.mp4",
+      "sha256": "c2dcea0599c0eeb0bac53918c4910807bd015643cba836313913d3c18cee2443",
+      "captions": "docs/demo/captions-judge.vtt",
+      "captions_sha256": "31bef1a68993ebe1bf2f02d8f35a5bf4503f8bd0570fe1bc89f6bc70337ad4d4",
+      "duration_seconds": 60,
+      "continuous_cues": 15,
+      "decoded_frames": 480,
+      "min_in_frame_luma_stddev": 30.323,
+      "max_mean_luma_pixel_error_of_original_ui_plane_scaled_320x150": 1.134,
+      "description": "Only the existing bottom editorial caption area is redrawn. No product result, screen, network check, waiting-time edit, or user action is changed. No audio."
+    }
+  ]
+}

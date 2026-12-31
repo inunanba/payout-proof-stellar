@@ -1,0 +1,298 @@
+{
+  "status": "CLEAN_DISTRIBUTION_CANDIDATE",
+  "page_hashes": {
+    "judge-v2/index.html": {
+      "prior": "07e668298b7c1872cbcafb6f84881cfd3a29e464c3329410d7ed1016d1946afc",
+      "current": "d3bda285b2112870ee19ae02feb55fadd71b7be187d88353827df32c88b8b93e",
+      "script_bodies_unchanged": true
+    },
+    "judge-v3/index.html": {
+      "prior": "0b26c7bab5097cf39872eb34c2dd8cd4648e58fd821a329d4bef8cb450ae9bca",
+      "current": "a8d5b9f5c7d26321501023d02fd031768a34a479329d3f9c015391a3c2832052",
+      "script_bodies_unchanged": true
+    },
+    "judge-v4/puzzle.html": {
+      "prior": "55cef453e46f0441dc45a9d088fb6597e6a07fe023980b2b7c8a556cb649a922",
+      "current": "df533bf5de41c974bce4b24d53ce5b50486acc97e098b2e9c0aaa5212306883d",
+      "script_bodies_unchanged": true
+    },
+    "judge-v5/index.html": {
+      "prior": "4dbfb3e50b4226305bf6fe620824ecd04a077acaf07329a21bcf670c3be272de",
+      "current": "4dbfb3e50b4226305bf6fe620824ecd04a077acaf07329a21bcf670c3be272de",
+      "script_bodies_unchanged": true
+    },
+    "judge-v5/tamper.html": {
+      "prior": "bf0f6f72e97c65bd63715d6f915e240b30a64424a57b13e5fa0626020d84b666",
+      "current": "bf0f6f72e97c65bd63715d6f915e240b30a64424a57b13e5fa0626020d84b666",
+      "script_bodies_unchanged": true
+    },
+    "judge-v5/puzzle.html": {
+      "prior": "2afa07c552967246acef4a48cb71b92c8a724392f8b55a1b76a8370bda056b79",
+      "current": "da9ebba61cef650dd1f00e0f072c62d067aa1e71a6fef81858c60e34a57f2922",
+      "script_bodies_unchanged": true
+    },
+    "judge-v5/lenses.html": {
+      "prior": "8ae0ee5733d4a3bb80a318cccc8ab935ad5e1e381d2b796a552276c6fc42cf27",
+      "current": "8ae0ee5733d4a3bb80a318cccc8ab935ad5e1e381d2b796a552276c6fc42cf27",
+      "script_bodies_unchanged": true
+    },
+    "judge-v5/csv.html": {
+      "prior": "bc6d2c2b5f4248fa06b958d4ad5d45a8e931c9499bca179560efa2d5e9687df7",
+      "current": "bc6d2c2b5f4248fa06b958d4ad5d45a8e931c9499bca179560efa2d5e9687df7",
+      "script_bodies_unchanged": true
+    },
+    "judge-v5/observations.html": {
+      "prior": "db85222f77e82654ebcea96e3a1411d5245dcb19d1c3e2e77b27054807289568",
+      "current": "db85222f77e82654ebcea96e3a1411d5245dcb19d1c3e2e77b27054807289568",
+      "script_bodies_unchanged": true
+    },
+    "team-proof-v1/Payout-Proof-Replay.html": {
+      "prior": "236a87c49bf65459377aba091bf678003f954ef9efbf32cc1c6466a3b31eeb3e",
+      "current": "ccc746b78a8706fe9a8e9fcd17c7a14bf9b718b8105ffdc9d2e299f3b2b6e9f4",
+      "script_bodies_unchanged": true
+    }
+  },
+  "browser": {
+    "exactBuild": {
+      "index": "4dbfb3e50b4226305bf6fe620824ecd04a077acaf07329a21bcf670c3be272de",
+      "tamper": "bf0f6f72e97c65bd63715d6f915e240b30a64424a57b13e5fa0626020d84b666",
+      "puzzle": "da9ebba61cef650dd1f00e0f072c62d067aa1e71a6fef81858c60e34a57f2922",
+      "lenses": "8ae0ee5733d4a3bb80a318cccc8ab935ad5e1e381d2b796a552276c6fc42cf27",
+      "csv": "bc6d2c2b5f4248fa06b958d4ad5d45a8e931c9499bca179560efa2d5e9687df7",
+      "observations": "db85222f77e82654ebcea96e3a1411d5245dcb19d1c3e2e77b27054807289568"
+    },
+    "runs": [
+      {
+        "set": "offline interactions",
+        "scope": "file",
+        "width": 1280,
+        "engine": "158.0.8127.0",
+        "groups": 28,
+        "passed": [
+          "archive starts without network",
+          "B includes third team binding",
+          "A restored",
+          "numbered quick and deep tours",
+          "tamper original",
+          "tamper memo",
+          "tamper amount",
+          "tamper recipient",
+          "tamper parent",
+          "tamper cutoff",
+          "tamper missing",
+          "fictional 10/12",
+          "fictional 12/12 same total",
+          "no verdict on incomplete puzzle",
+          "four lenses case 0",
+          "four lenses case 1",
+          "four lenses case 2",
+          "four lenses case 3",
+          "four lenses case 4",
+          "team CSV baseline",
+          "team CSV one stroop",
+          "bounded exception export",
+          "local dual inputs four outcomes",
+          "exported report recomputed from both local inputs",
+          "changed CRLF rejected, downloaded input retains exact bytes",
+          "broken observations reject with no rows",
+          "incomplete supplied window no verdicts",
+          "reload resets inputs/report"
+        ],
+        "unexpected": [],
+        "pageErrors": []
+      },
+      {
+        "set": "offline interactions",
+        "scope": "file",
+        "width": 390,
+        "engine": "158.0.8127.0",
+        "groups": 28,
+        "passed": [
+          "archive starts without network",
+          "B includes third team binding",
+          "A restored",
+          "numbered quick and deep tours",
+          "tamper original",
+          "tamper memo",
+          "tamper amount",
+          "tamper recipient",
+          "tamper parent",
+          "tamper cutoff",
+          "tamper missing",
+          "fictional 10/12",
+          "fictional 12/12 same total",
+          "no verdict on incomplete puzzle",
+          "four lenses case 0",
+          "four lenses case 1",
+          "four lenses case 2",
+          "four lenses case 3",
+          "four lenses case 4",
+          "team CSV baseline",
+          "team CSV one stroop",
+          "bounded exception export",
+          "local dual inputs four outcomes",
+          "exported report recomputed from both local inputs",
+          "changed CRLF rejected, downloaded input retains exact bytes",
+          "broken observations reject with no rows",
+          "incomplete supplied window no verdicts",
+          "reload resets inputs/report"
+        ],
+        "unexpected": [],
+        "pageErrors": []
+      },
+      {
+        "set": "offline interactions",
+        "scope": "loopback",
+        "width": 1280,
+        "engine": "158.0.8127.0",
+        "groups": 28,
+        "passed": [
+          "archive starts without network",
+          "B includes third team binding",
+          "A restored",
+          "numbered quick and deep tours",
+          "tamper original",
+          "tamper memo",
+          "tamper amount",
+          "tamper recipient",
+          "tamper parent",
+          "tamper cutoff",
+          "tamper missing",
+          "fictional 10/12",
+          "fictional 12/12 same total",
+          "no verdict on incomplete puzzle",
+          "four lenses case 0",
+          "four lenses case 1",
+          "four lenses case 2",
+          "four lenses case 3",
+          "four lenses case 4",
+          "team CSV baseline",
+          "team CSV one stroop",
+          "bounded exception export",
+          "local dual inputs four outcomes",
+          "exported report recomputed from both local inputs",
+          "changed CRLF rejected, downloaded input retains exact bytes",
+          "broken observations reject with no rows",
+          "incomplete supplied window no verdicts",
+          "reload resets inputs/report"
+        ],
+        "unexpected": [],
+        "pageErrors": []
+      },
+      {
+        "set": "offline interactions",
+        "scope": "loopback",
+        "width": 390,
+        "engine": "158.0.8127.0",
+        "groups": 28,
+        "passed": [
+          "archive starts without network",
+          "B includes third team binding",
+          "A restored",
+          "numbered quick and deep tours",
+          "tamper original",
+          "tamper memo",
+          "tamper amount",
+          "tamper recipient",
+          "tamper parent",
+          "tamper cutoff",
+          "tamper missing",
+          "fictional 10/12",
+          "fictional 12/12 same total",
+          "no verdict on incomplete puzzle",
+          "four lenses case 0",
+          "four lenses case 1",
+          "four lenses case 2",
+          "four lenses case 3",
+          "four lenses case 4",
+          "team CSV baseline",
+          "team CSV one stroop",
+          "bounded exception export",
+          "local dual inputs four outcomes",
+          "exported report recomputed from both local inputs",
+          "changed CRLF rejected, downloaded input retains exact bytes",
+          "broken observations reject with no rows",
+          "incomplete supplied window no verdicts",
+          "reload resets inputs/report"
+        ],
+        "unexpected": [],
+        "pageErrors": []
+      },
+      {
+        "set": "intercepted historical projections, not a real current live check",
+        "width": 1280,
+        "firstMatchReads": 14,
+        "startThenFailureClearsMatch": true,
+        "reloadClearsMatch": true,
+        "stickyAtBottom": true,
+        "states": [
+          "idle",
+          "checking",
+          "matched",
+          "checking",
+          "unverified"
+        ],
+        "errors": []
+      },
+      {
+        "set": "intercepted historical projections, not a real current live check",
+        "width": 390,
+        "firstMatchReads": 14,
+        "startThenFailureClearsMatch": true,
+        "reloadClearsMatch": true,
+        "stickyAtBottom": true,
+        "states": [
+          "idle",
+          "checking",
+          "matched",
+          "checking",
+          "unverified"
+        ],
+        "errors": []
+      }
+    ]
+  },
+  "notes": [
+    "Original media/screens and prior evidence retain their own source hashes; the visible wording in the fictional puzzle has been neutralized. No claim that an older capture is of the new byte-for-byte page.",
+    "Local checks are not a production security audit. No new transactions or transfer of funds.",
+    "The historical team replay footer wording was neutralized. Historical hashes are retained in the recorded verification logs, not represented as current."
+  ],
+  "runtime_checks": {
+    "review_py": {
+      "exit": 0,
+      "start_utc": "2026-12-23T10:58:07Z",
+      "live_six_closed_ledgers": 362,
+      "pages_both_orders": 26,
+      "cut_A": "2/3",
+      "cut_B": "3/3",
+      "stage_regressions": [
+        31,
+        27
+      ]
+    },
+    "review_stellar_py_default": {
+      "exit": 0,
+      "offline_tests": 31
+    },
+    "review_stellar_py_explicit": {
+      "exit": 0,
+      "offline_tests": 31
+    },
+    "v2_tests": 20,
+    "v3_tests": 48,
+    "v3_seeded_cases": 256,
+    "v4_live_tests": 49,
+    "v4_csv_groups": 16,
+    "v4_csv_parity_cases": 260,
+    "v5_obs_checks": 55,
+    "v5_tamper_groups": 4,
+    "v5_python_differential": 14,
+    "v5_archive_checkpoints": 2,
+    "v5_python_tamper_tests": 2,
+    "v5_cli_report": true
+  },
+  "media_screening": {
+    "video_sha256": "ddaeca45053a985deeef31b49f4bfea105d809529d4567bc6bda802637c19f63",
+    "ocr_scope": "All included static PNG/WebP/JPEG images and 48 one-frame-per-second samples of the 48-second original recording; no internal-name matches in OCR. Sampling is not a proof of every frame."
+  }
+}

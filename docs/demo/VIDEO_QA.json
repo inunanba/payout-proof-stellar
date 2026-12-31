@@ -1,0 +1,221 @@
+{
+  "format": "payout-proof-narrated-demo/v1",
+  "video": "payout-proof-final.mp4",
+  "sha256": "1e8823d40ccb46a2ba935782f2a294a86b2678c3dbb435f6dadcb1870951a210",
+  "captions": "payout-proof-final.vtt",
+  "captions_sha256": "54c638d8cd4c955fab7630fa396cbfe88394cddafcc0e3349cc2d7185685adfd",
+  "duration_seconds": 97.91666666666667,
+  "chapters": [
+    {
+      "start_seconds": 0.0,
+      "title": "Review the individual awards"
+    },
+    {
+      "start_seconds": 10.5,
+      "title": "Follow the public record"
+    },
+    {
+      "start_seconds": 20.667,
+      "title": "Audit a CSV spreadsheet"
+    },
+    {
+      "start_seconds": 41.792,
+      "title": "Check different payment evidence"
+    },
+    {
+      "start_seconds": 78.708,
+      "title": "Why totals are not enough"
+    },
+    {
+      "start_seconds": 92.208,
+      "title": "Review before taking action"
+    }
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "duration": "97.916667",
+      "nb_frames": "2350"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 1,
+      "avg_frame_rate": "0/0",
+      "duration": "97.916000",
+      "nb_frames": "4591"
+    }
+  ],
+  "decoded_all_frames_and_audio": true,
+  "narration_voice": "local English synthetic libflite/slt; no music or human voice",
+  "audio_check": "Per cue expected PCM compared to decoded AAC; text file passed to synthesizer and VTT and burned caption generated from the same input. OCR independently checked all decoded subtitle scenes. No auditory perceptual review available in this environment.",
+  "subtitle_reserved_below_content": true,
+  "audio_voiceover_source_sha256": "5fe50a9264151a4d4cecb38a031bb4e3bb39ed0b2f4162e0a5ab265ec7604379",
+  "cues": [
+    {
+      "cue": 1,
+      "text": "Our test spreadsheet lists three awards. Two are five lumens each and go to the same account.",
+      "subtitle_start_s": 0.166667,
+      "subtitle_end_s": 5.576667,
+      "pcm_aac_waveform_correlation": 0.999989,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 2,
+      "text": "An amount alone cannot tell the reviewer which payment belongs to which award.",
+      "subtitle_start_s": 6.083333,
+      "subtitle_end_s": 10.163333,
+      "pcm_aac_waveform_correlation": 0.999992,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 3,
+      "text": "At the first saved ledger cutoff, the public history contains two matching awards.",
+      "subtitle_start_s": 10.666667,
+      "subtitle_end_s": 15.636667,
+      "pcm_aac_waveform_correlation": 0.999991,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 4,
+      "text": "Move to a later ledger. The third appears, without sending anything again.",
+      "subtitle_start_s": 16.166667,
+      "subtitle_end_s": 20.296667,
+      "pcm_aac_waveform_correlation": 0.999992,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 5,
+      "text": "The reviewer loads a spreadsheet into Payout Proof on their own computer. Only public account and search parameters go to Horizon.",
+      "subtitle_start_s": 20.833333,
+      "subtitle_end_s": 28.213333,
+      "pcm_aac_waveform_correlation": 0.999991,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 6,
+      "text": "Horizon is Stellar's public history service. On this read-only check, all three rows match their own payment operation.",
+      "subtitle_start_s": 28.75,
+      "subtitle_end_s": 35.44,
+      "pcm_aac_waveform_correlation": 0.999989,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 7,
+      "text": "Save the report so a colleague can inspect each payment reference and the history the app checked.",
+      "subtitle_start_s": 35.958333,
+      "subtitle_end_s": 41.428333,
+      "pcm_aac_waveform_correlation": 0.999991,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 8,
+      "text": "Next we read existing public Testnet records from other users, including USDC and a separate test token. We did not issue them.",
+      "subtitle_start_s": 41.958333,
+      "subtitle_end_s": 49.648333,
+      "pcm_aac_waveform_correlation": 0.99999,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 9,
+      "text": "A token name alone is not enough. We only accept this custom token with its explicitly approved issuer.",
+      "subtitle_start_s": 50.166667,
+      "subtitle_end_s": 56.026667,
+      "pcm_aac_waveform_correlation": 0.999994,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 10,
+      "text": "For a shared classic account, we check the recipient number and issuer. In these cases, an unexpected issuer prevents a match.",
+      "subtitle_start_s": 56.541667,
+      "subtitle_end_s": 64.181667,
+      "pcm_aac_waveform_correlation": 0.999991,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 11,
+      "text": "A contract credit can carry a routing number. Only the recorded route matches. This is a credit effect, not a full payout receipt.",
+      "subtitle_start_s": 64.708333,
+      "subtitle_end_s": 72.158333,
+      "pcm_aac_waveform_correlation": 0.999989,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 12,
+      "text": "A failed transaction proves that attempt failed. It does not tell us whether another attempt succeeded.",
+      "subtitle_start_s": 72.666667,
+      "subtitle_end_s": 78.366667,
+      "pcm_aac_waveform_correlation": 0.99999,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 13,
+      "text": "Now try a fictional example. Twelve awards total sixty lumens, yet only ten have matching references.",
+      "subtitle_start_s": 78.875,
+      "subtitle_end_s": 85.435,
+      "pcm_aac_waveform_correlation": 0.99999,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 14,
+      "text": "Correct the reference and memo in the simulation. The total stays sixty, but all twelve now match.",
+      "subtitle_start_s": 85.958333,
+      "subtitle_end_s": 91.858333,
+      "pcm_aac_waveform_correlation": 0.999992,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    },
+    {
+      "cue": 15,
+      "text": "Payout Proof reads evidence and never sends funds. Check the receipt before deciding what to do.",
+      "subtitle_start_s": 92.375,
+      "subtitle_end_s": 97.545,
+      "pcm_aac_waveform_correlation": 0.999992,
+      "ffmpeg_decoded_burned_text_ocr": true,
+      "synthesis_input_and_vtt_exact": true
+    }
+  ],
+  "fresh_local_witness": {
+    "summary": {
+      "MATCHED": 3
+    },
+    "format": "SDP_PAYMENT_EXPORT",
+    "coverage": {
+      "pages_read": 2,
+      "records_scanned": 4,
+      "unreadable_payments": 0,
+      "head": "27417104122699777",
+      "tail": "27417074057887745",
+      "retained_history_end": true,
+      "stop": "EMPTY_PAGE",
+      "scope": "Retained account operations only; direct payments only."
+    },
+    "receipt_sha256": "fd8a39c7b2db542a3bb85dae5db2ca52a93744921a874ef2159060b1361a5038",
+    "transport": "Browser loopback-only native Python HTTPS Horizon Testnet GET; default TLS validation; no external browser request."
+  },
+  "base_witness_capture_sha256": "6e6f57f82fa8d7f4bb91584defb9350f15b7cb23a03ab88ed9cb22c4e3c1a3c3",
+  "extension_view_sha256": "53b8e3574c9974f647825ad984600ac2314b9bc6a14b7ea6b9c10ddfabb0c78f",
+  "public_readback_sha256": "72a624d50b13b92758c55e3928f086bf59e5e2f1af51d5139a03a9c4a20959a8",
+  "extension_provenance": "Recorded independently verified public Testnet readback, not a dynamic API or new payment",
+  "earliest_previous_attempt": "The first local audit matched three operations but the retained-history tail was unavailable; the second recorded run reached the empty page and matched the same three. The movie shows the second run. This is not a full census.",
+  "old_videos_retained": true,
+  "limitations": "Different public Testnet records witnessed, not new team issuance or transfers. The CAP-84 observation checks debit/credit effects and recipient routing, not a virtual account balance or settlement. No transaction sent; no mainnet access."
+}

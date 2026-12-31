@@ -1,0 +1,90 @@
+{
+  "format": "stellar-normalized-observation/v1",
+  "provenance": "FICTIONAL",
+  "network": "Test SDF Network ; September 2015",
+  "source": "GACROI2E55SAZ3DMACJZLQRTTS4ORJJSN26G2OS4ITB5EP7ZBECYCJGC",
+  "after_ledger": 700,
+  "through_ledger": 710,
+  "coverage": {
+    "complete": true,
+    "terminal_page_empty": true,
+    "transaction_count": 3,
+    "payment_count": 3
+  },
+  "journal": {
+    "plan_sha256": "b8fb3c1e884108b5c234a1f885dd8e2a9b80962bdb1c33fe0fcba237515a5b52",
+    "links": [
+      {
+        "line_id": "POSTER",
+        "transaction_hash": "005a7a492c7c8ef370d2ba3bb85935159e2625e0fe9c12f4dfbb4e1ef9ab40ac",
+        "operation_id": "3010772078593",
+        "ledger": 701
+      },
+      {
+        "line_id": "FLYER",
+        "transaction_hash": "545187d911061e8839ea4b6316a6bef135909d53f06ac9de1b9025310781261d",
+        "operation_id": "3015067045889",
+        "ledger": 702
+      },
+      {
+        "line_id": "BANNER",
+        "transaction_hash": "fe8d44e4f6969d9d90a4452a95177a9aec7c14cb71ef96b2a57051be99969886",
+        "operation_id": "3019362013185",
+        "ledger": 703
+      }
+    ]
+  },
+  "transactions": [
+    {
+      "hash": "005a7a492c7c8ef370d2ba3bb85935159e2625e0fe9c12f4dfbb4e1ef9ab40ac",
+      "ledger": 701,
+      "successful": true,
+      "memo_type": "id",
+      "memo": "18446744073709551615",
+      "payments": [
+        {
+          "id": "3010772078593",
+          "type": "payment",
+          "source": "GACROI2E55SAZ3DMACJZLQRTTS4ORJJSN26G2OS4ITB5EP7ZBECYCJGC",
+          "destination": "GASYQ56W6PVJQU4RSU56A3QXCJRRGUTHYRKVC3NRJLGKA54SUBMNJMB4",
+          "asset": "XLM",
+          "amount": "5"
+        }
+      ]
+    },
+    {
+      "hash": "545187d911061e8839ea4b6316a6bef135909d53f06ac9de1b9025310781261d",
+      "ledger": 702,
+      "successful": true,
+      "memo_type": "text",
+      "memo": "Art, winter",
+      "payments": [
+        {
+          "id": "3015067045889",
+          "type": "payment",
+          "source": "GACROI2E55SAZ3DMACJZLQRTTS4ORJJSN26G2OS4ITB5EP7ZBECYCJGC",
+          "destination": "GASYQ56W6PVJQU4RSU56A3QXCJRRGUTHYRKVC3NRJLGKA54SUBMNJMB4",
+          "asset": "XLM",
+          "amount": "2.0"
+        }
+      ]
+    },
+    {
+      "hash": "91c3a3851f4e637ce92e562e6cccc5fd6a8978422f935fe984c7a7b2fc9128f0",
+      "ledger": 704,
+      "successful": true,
+      "memo_type": "text",
+      "memo": "Badge",
+      "payments": [
+        {
+          "id": "3023656980481",
+          "type": "payment",
+          "source": "GACROI2E55SAZ3DMACJZLQRTTS4ORJJSN26G2OS4ITB5EP7ZBECYCJGC",
+          "destination": "GASYQ56W6PVJQU4RSU56A3QXCJRRGUTHYRKVC3NRJLGKA54SUBMNJMB4",
+          "asset": "XLM",
+          "amount": "0.75"
+        }
+      ]
+    }
+  ]
+}

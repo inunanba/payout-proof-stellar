@@ -1,0 +1,148 @@
+{
+  "source_file_sha256": {
+    "account-audit/account_audit.py": "27fc2532cd036ad56b6e0cf5898247f88e3dfd585798c83e424e5945586af263",
+    "account-audit/serve_audit.py": "7ce25ce1e939a95fcc61819de824c7f97aeb548e94ab5ba9bfcea56d6c0167eb",
+    "account-audit/audit.html": "4f910c146acca29620cea0ad637af7aa1faf75755c046b927602aa5a5b035db5",
+    "account-audit/desk.js": "751cfcdb7e55041bd78198d0e2760d7e3c98f3e3bca8d6b0a1a787b550377b28",
+    "account-audit/example-sdp-shape.csv": "84494b8b0c3eef4bf668be228cc9acd545f18a11b86bfbf2bac6e1a272606342",
+    "judge-v5/index.html": "4dbfb3e50b4226305bf6fe620824ecd04a077acaf07329a21bcf670c3be272de",
+    "judge-v5/puzzle.html": "da9ebba61cef650dd1f00e0f072c62d067aa1e71a6fef81858c60e34a57f2922"
+  },
+  "shots": [
+    {
+      "name": "title",
+      "text": "EVIDENCE DESK / STELLAR TESTNET Was every prize paid? For prize organizers: see which promised payout has a matching payment, which still needs investigation, and why you should not send the batch again. 30-second tour ↓ 3-minute walkthrough ↓",
+      "sha256": "4fff1fe5ad00acca0f0855f4f4b73684dd4a228906f4832ab94e6957f1a6b5b7",
+      "dimensions": [
+        1420,
+        269
+      ]
+    },
+    {
+      "name": "early",
+      "text": "ARCHIVED EVIDENCE · THREE REAL TESTNET PAYMENTS The third prize is not visible yet. Stop the replay at A. The third operation is in the very next ledger. No reason to resend. 2 / 3 bound payments in window",
+      "sha256": "3df65460da81186f68d433ed35a7086a3713779f7e74899c6fcd880b6f61f55a",
+      "dimensions": [
+        1420,
+        144
+      ]
+    },
+    {
+      "name": "earlyrows",
+      "text": "01 / THE ACTUAL EVIDENCE One ledger window, two endings. A · 6,383,541 B · 6,383,543 PRIZE LINE AMOUNT TYPED MEMO OBSERVATION EVIDENCE DEMO-01 5.0000000 XLM text · ORBIT-01 In window Horizon transaction · 6,383,539 DEMO-02 5.0000000 XLM id · 2026122201 In window Horizon transaction · 6,383,540 DEMO-03 1.0000000 XLM none After cutoff Horizon transaction · 6,383,542 Inspect the three saved operation receipts A missing row at A is not an unpaid prize. Both archives start at ledger 6,383,537 (exclusive). Three transfers on testnet, not real money. The team's list was recorded after execution, not approved before it.",
+      "sha256": "0e7ad3bd1941c263864304d1acf3a5a07b873476c4992d51595f0d6f64f17b4f",
+      "dimensions": [
+        1420,
+        474
+      ]
+    },
+    {
+      "name": "late",
+      "text": "ARCHIVED EVIDENCE · THREE REAL TESTNET PAYMENTS All three bound payments are visible. Close the window two ledgers later. The same three-row manifest now has three exact references. 3 / 3 bound payments in window",
+      "sha256": "93abc2f970e97d40e5dce95d1e18357942b10890805c9c345284b00e9b36c849",
+      "dimensions": [
+        1420,
+        144
+      ]
+    },
+    {
+      "name": "laterows",
+      "text": "01 / THE ACTUAL EVIDENCE One ledger window, two endings. A · 6,383,541 B · 6,383,543 PRIZE LINE AMOUNT TYPED MEMO OBSERVATION EVIDENCE DEMO-01 5.0000000 XLM text · ORBIT-01 In window Horizon transaction · 6,383,539 DEMO-02 5.0000000 XLM id · 2026122201 In window Horizon transaction · 6,383,540 DEMO-03 1.0000000 XLM none In window Horizon transaction · 6,383,542 Inspect the three saved operation receipts A missing row at A is not an unpaid prize. Both archives start at ledger 6,383,537 (exclusive). Three transfers on testnet, not real money. The team's list was recorded after execution, not approved before it.",
+      "sha256": "ec04576f93cb1881d42c11de6d7f8b0f33ca2ff5a8298fee1948aad08cbba7f4",
+      "dimensions": [
+        1420,
+        474
+      ]
+    },
+    {
+      "name": "puzzle-start",
+      "text": "FICTIONAL · NO CHAIN ACTIVITY The totals match. Do the prizes? Comparing the approved plan with 12 editable observations. 60 / 60 Planned / observed XLM 10 / 12 Exact prize matches",
+      "sha256": "20331d895b3e241e93e6cb5b71bf499a80d25500b60cd5e8e69748ef720a2e63",
+      "dimensions": [
+        1420,
+        155
+      ]
+    },
+    {
+      "name": "puzzle-edit",
+      "text": "FICTIONAL · NO CHAIN ACTIVITY The totals match. Do the prizes? Comparing the approved plan with 12 editable observations. 60 / 60 Planned / observed XLM 10 / 12 Exact prize matches Draft edit, not yet compared. The totals and row verdicts still describe the last applied copy. Choose Apply & compare to update them. INPUT / SIMULATED OBSERVATIONS ONLY Edit the evidence All 12 rows and edits are fictional. This tab never connects to Stellar. The approved plan and receipt journal stay frozen. Each fictional reference selects both an operation and its transaction. Edit an observation, then compare again. Observation to edit 1 · #7001 · AWARD/01 2 · #7002 · AWARD/02 3 · #7003 · AWARD/03 4 · #7004 · AWARD/04 5 · #7005 · AWARD/05 6 · #7006 · AWARD/06 7 · #7007 · AWARD/07 8 · #7008 · AWARD/08 9 · #7009 · AWARD/09 10 · #7010 · AWARD/10 11 · #7011 · AWARD/11 12 · #7013 · AWARD/04 Operation reference Amount · test XLM Destination Demo receiver A Demo receiver B Text memo Selected evidence identity Apply & compare Add observation Remove selected All evidence pages present Reset example Draft only. Apply to recalculate the verdicts. OPERATOR'S DECISION What the totals hide 10 of 12 prizes match exactly. 1 successful operation(s) have no journal binding. Inspect the exceptions below. Do not rerun the batch. Re-read the complete window and inspect the original receipt before any separate human payment decision. This tool never sends payments. Try a counterfactual Start from the reset example. Select the extra observation #7013. Change its reference to 7012 and memo to AWARD/12. Apply: the total stays at 60, but all 12 rows now match. You changed a fictional copy, not the ledger. What counts as a match? EVIDENCE TRAIL Twelve promised prizes Exceptions only Unassigned observed references: #7013 PRIZE-04 Possible duplicate Journal #7004 · expected 5.0000000 XLM, receiver A, memo AWARD/04. Bound reference matches, but unassigned #7013 has the same economic terms. Not a proven double payment. PRIZE-12 Not observed Journal #7012 · expected 5.0000000 XLM, receiver A, memo AWARD/12. No observation for this reference inside the selected complete window.",
+      "sha256": "15d75d5493a718e8e363f8c093394191b296259c20a609ed59389b5b91b41128",
+      "dimensions": [
+        1420,
+        1315
+      ]
+    },
+    {
+      "name": "puzzle-end",
+      "text": "FICTIONAL · NO CHAIN ACTIVITY Every reference matches. Comparing the approved plan with 12 editable observations. 60 / 60 Planned / observed XLM 12 / 12 Exact prize matches",
+      "sha256": "c9c68b94f9e10c75eda88669c1ff3b94b70a432c1e6191be2e48fb72ca05a757",
+      "dimensions": [
+        1420,
+        155
+      ]
+    },
+    {
+      "name": "load",
+      "text": "Audit one CSV Local only: your CSV stays on this computer. Horizon receives only the public account and paging parameters. No login, secret seed, signing or resend. 1. Public distributor (G… or M…) 2. Payment plan or official SDP payment export Local file selected. 3. Search budget Up to 3 pages · 150 operations Up to 10 pages · 500 operations Up to 20 pages · 1,000 operations Check Testnet Load example",
+      "sha256": "9e58793393e24cb70e8b1ad6bc83a71ca9ca7fdabae10f72c4213d20c07d7169",
+      "dimensions": [
+        1120,
+        664
+      ]
+    },
+    {
+      "name": "audit-match",
+      "text": "EVIDENCE RECEIPT What did we observe? Receipt ready. A match proves only the identified operation. 2 page(s), 4 operation(s). Stop: EMPTY_PAGE; unreadable payment rows: 0. MATCHED: 3 DEMO-01 · MATCHED exact locator and terms Operation 27417091237756929 DEMO-02 · MATCHED exact locator and terms Operation 27417095532744705 DEMO-03 · MATCHED exact locator and terms Operation 27417104122699777 Save full evidence JSON",
+      "sha256": "e5c29556a60b78b03d2eb0503843a0de25acdef1fa3705120c523f895a3936be",
+      "dimensions": [
+        1120,
+        784
+      ]
+    },
+    {
+      "name": "audit-results",
+      "text": "DEMO-01 · MATCHED exact locator and terms Operation 27417091237756929 DEMO-02 · MATCHED exact locator and terms Operation 27417095532744705 DEMO-03 · MATCHED exact locator and terms Operation 27417104122699777",
+      "sha256": "e445bc9b7b5bf79529782ee3ce39c9f31f24f7389f2836e8c3a8b927973ac1bf",
+      "dimensions": [
+        1043,
+        358
+      ]
+    },
+    {
+      "name": "save",
+      "text": "Save full evidence JSON",
+      "sha256": "adc50ca6ec31f2cedf852390df132aa41fd528e49519eb12858f8ee761c55511",
+      "dimensions": [
+        258,
+        54
+      ]
+    }
+  ],
+  "action_log": [
+    "#cutB",
+    "#apply",
+    "#sample",
+    "#go",
+    "#download"
+  ],
+  "browser_external_requests": [],
+  "errors": [],
+  "observed_live": {
+    "summary": {
+      "MATCHED": 3
+    },
+    "format": "SDP_PAYMENT_EXPORT",
+    "coverage": {
+      "pages_read": 2,
+      "records_scanned": 4,
+      "unreadable_payments": 0,
+      "head": "27417104122699777",
+      "tail": "27417074057887745",
+      "retained_history_end": true,
+      "stop": "EMPTY_PAGE",
+      "scope": "Retained account operations only; direct payments only."
+    },
+    "receipt_sha256": "fd8a39c7b2db542a3bb85dae5db2ca52a93744921a874ef2159060b1361a5038",
+    "transport": "Browser loopback-only native Python HTTPS Horizon Testnet GET; default TLS validation; no external browser request."
+  }
+}

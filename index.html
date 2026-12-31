@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Payout Proof | Stellar payment review</title>
+<style>
+:root{--ink:#102921;--paper:#f4f7ef;--leaf:#134c39;--line:#b8cabb;--quiet:#4d6a5d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:40px clamp(18px,4vw,36px) 60px}
+h1{max-width:15ch;font:650 clamp(36px,5.5vw,62px)/1.02 Georgia,serif;letter-spacing:-.03em;margin:12px 0 20px}
+h2{font:650 clamp(23px,3.5vw,32px)/1.15 Georgia,serif;margin:0 0 12px}
+h3{font-size:19px;margin:10px 0}p{max-width:75ch}
+.eyebrow{font:700 13px/1.4 ui-monospace,monospace;letter-spacing:.1em;color:var(--quiet)}
+a{color:#124c39;text-underline-offset:3px}nav{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
+nav a{padding:12px 16px;border:1px solid var(--leaf);border-radius:6px;text-decoration:none;font-weight:650}
+nav a:first-child{background:var(--leaf);color:white}
+img,video{width:100%;height:auto;background:#0c2430;border:1px solid var(--line);border-radius:8px}
+video{display:block;aspect-ratio:16/9}.hero{margin:14px 0 28px}
+section{margin:36px 0}.panel{background:white;border:1px solid var(--line);border-radius:10px;padding:clamp(15px,3vw,25px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px}.film{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(200px,1fr);gap:20px;align-items:start}
+pre{overflow:auto;background:white;padding:14px;border:1px solid var(--line);border-radius:6px;font-size:14px}
+ol li{margin:9px 0}.chapters{list-style:none;padding:0;margin:10px 0;display:grid;gap:7px}
+.chapters button{width:100%;display:flex;text-align:left;gap:10px;align-items:baseline;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);font:600 14px/1.35 system-ui;padding:10px 12px;cursor:pointer}
+.chapters button:hover,.chapters button[aria-current="true"]{background:#deeee2;border-color:#4e7b60}.time{font:700 13px ui-monospace,monospace;color:var(--leaf);flex:0 0 36px}
+button:focus-visible,a:focus-visible{outline:3px solid #237c60;outline-offset:3px}.quiet{font-size:14px;color:var(--quiet)}code{overflow-wrap:anywhere}
+@media(max-width:680px){main{padding-top:22px}.film{grid-template-columns:minmax(0,1fr)}.chapters button{min-height:44px}.grid{gap:12px}nav a{flex:1 1 140px;text-align:center}}
+</style>
+</head>
+<body><main>
+<header class="hero">
+<p class="eyebrow">PAYOUT PROOF · STELLAR TESTNET</p>
+<h1>Did every award get its own payment?</h1>
+<p>A prize organizer has a list of awards and needs to check each payment. Two awards may have the same amount and go to the same account. Payout Proof compares each spreadsheet row with an individual payment on Stellar, even in that case. It runs without a wallet and cannot send money.</p>
+<nav aria-label="Demonstration">
+<a href="#video">Watch the walkthrough</a>
+<a href="judge-v5/index.html">Try the three-award demo</a>
+<a href="account-audit/evidence.html">Inspect additional evidence</a>
+<a href="#spreadsheet">Run the CSV checker</a>
+</nav>
+</header>
+<section id="video" class="panel">
+<h2>Walk through a payment review</h2>
+<p>English narration and matching captions. Each chapter jumps to a specific part of the recorded demonstration.</p>
+<div class="film">
+<div>
+<video id="walkthrough" controls playsinline preload="metadata" src="docs/demo/payout-proof-final.mp4"></video>
+<p class="quiet"><a href="docs/demo/payout-proof-final.mp4">Open the video file</a> · <a href="docs/demo/payout-proof-final.vtt">Read the captions</a></p>
+</div>
+<div>
+<h3>Chapters</h3>
+<ul class="chapters"><li><button type="button" data-time="0.0" aria-label="Jump to Review the individual awards at 0:00"><span class="time">0:00</span><span>Review the individual awards</span></button></li>
+<li><button type="button" data-time="10.5" aria-label="Jump to Follow the public record at 0:10"><span class="time">0:10</span><span>Follow the public record</span></button></li>
+<li><button type="button" data-time="20.667" aria-label="Jump to Audit a CSV spreadsheet at 0:20"><span class="time">0:20</span><span>Audit a CSV spreadsheet</span></button></li>
+<li><button type="button" data-time="41.792" aria-label="Jump to Check different payment evidence at 0:41"><span class="time">0:41</span><span>Check different payment evidence</span></button></li>
+<li><button type="button" data-time="78.708" aria-label="Jump to Why totals are not enough at 1:18"><span class="time">1:18</span><span>Why totals are not enough</span></button></li>
+<li><button type="button" data-time="92.208" aria-label="Jump to Review before taking action at 1:32"><span class="time">1:32</span><span>Review before taking action</span></button></li></ul>
+<p id="video-note" role="status" class="quiet"></p>
+</div>
+</div>
+</section>
+<section>
+<h2>Try the three awards</h2>
+<p>We sent these awards on Testnet, Stellar's test network. They have no monetary value. Each numbered ledger records the network at a particular point in time.</p>
+<img src="docs/judge-desk-full.png" alt="Two awards before the first ledger cutoff, a third after it">
+<ol>
+<li>Open the <a href="judge-v5/index.html">judge desk</a> and choose <strong>A · 6,383,541</strong>. Only two of our three awards are visible at that ledger.</li>
+<li>Choose <strong>B · 6,383,543</strong>. The later ledger reveals the third original payment.</li>
+<li>Choose <strong>Recheck with Horizon</strong> to query the public Testnet records directly from your browser. If a connection fails, the desk reports an unverified result.</li>
+<li>Open <a href="judge-v5/puzzle.html">03 Prize puzzle</a>. In this fictional example, the total amount is correct even though two award references do not match.</li>
+</ol>
+</section>
+<section class="panel">
+<h2>Inspect a wider set of payment evidence</h2>
+<p>We also examine public Testnet payments made by other participants. They illustrate token issuer identity, additional account identifiers and recorded failures. The evidence page identifies whose records were used, which checks were performed and what remains unresolved.</p>
+<a href="account-audit/evidence.html">Open the evidence page</a> · <a href="account-audit/public-witness-csv/README.md">Download the individual CSVs</a>
+</section>
+<section id="spreadsheet">
+<h2>Check your own spreadsheet</h2>
+<p>Download and extract the complete repository. Open a terminal in the repository's top folder. The spreadsheet checker needs Python 3.9 or later and no extra packages. Run:</p>
+<pre>python3 -B account-audit/serve_audit.py</pre>
+<p>Open <code>http://127.0.0.1:8789/</code> on the same computer, select <strong>Load example</strong> and select <strong>Check Testnet</strong>. Use <strong>Save full evidence JSON</strong> to save the result. The spreadsheet stays on your computer. Read the <a href="README.md">README</a> and <a href="account-audit/README.md">CSV guide</a> for all steps and limits.</p>
+</section>
+<p class="quiet">Payout Proof is an early-stage read-only Testnet tool. The older <a href="docs/witness/one-csv-judge.mp4">29-second spreadsheet recording</a> and <a href="docs/demo/payout-proof-judge.mp4">60-second archival walkthrough</a> remain available as historical demonstrations.</p>
+</main>
+<script>
+const video=document.getElementById("walkthrough");
+const chapterButtons=[...document.querySelectorAll("button[data-time]")];
+const note=document.getElementById("video-note");
+function highlight(){
+ let active=chapterButtons[0];
+ for(const button of chapterButtons){if(Number(button.dataset.time)<=video.currentTime+.05)active=button}
+ for(const button of chapterButtons){if(button===active)button.setAttribute("aria-current","true");else button.removeAttribute("aria-current")}
+}
+for(const button of chapterButtons){button.addEventListener("click",()=>{
+ const jump=()=>{video.currentTime=Number(button.dataset.time);highlight();video.play().catch(()=>{note.textContent="Chapter selected. Press Play if playback did not start."})};
+ if(video.readyState>0)jump();else{video.addEventListener("loadedmetadata",jump,{once:true});note.textContent="Loading the recorded video.";video.load()}
+})}
+video.addEventListener("timeupdate",highlight);
+video.addEventListener("seeked",()=>{note.textContent="";highlight()});
+video.addEventListener("error",()=>{note.textContent="This browser could not open the video. Use the video file link or read the captions."});
+highlight();
+</script>
+</body></html>

@@ -1,0 +1,19 @@
+# Optional template. The maintainer can copy this to .github/workflows/offline.yml
+# after confirming the repository's Actions allowance. The package never activates it.
+name: Payout Proof offline checks
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: payout-proof-offline-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Run dependency-free Python and Node checks
+        run: python3 -B ci/offline_checks.py

@@ -1,0 +1,80 @@
+{
+  "report": {
+    "format": "stellar-local-payout-report/v5",
+    "provenance": "FICTIONAL",
+    "scope": {
+      "source": "GACROI2E55SAZ3DMACJZLQRTTS4ORJJSN26G2OS4ITB5EP7ZBECYCJGC",
+      "network": "Test SDF Network ; September 2015",
+      "after_ledger": 700,
+      "through_ledger": 710,
+      "declaration": "DECLARED_COMPLETE_NOT_AUTHENTICATED",
+      "complete": true,
+      "terminal_page_empty": true,
+      "transaction_count": 3,
+      "payment_count": 3
+    },
+    "inputs": {
+      "plan_sha256": "b8fb3c1e884108b5c234a1f885dd8e2a9b80962bdb1c33fe0fcba237515a5b52",
+      "observations_sha256": "27fc5e1635ac37b703a939e4ce271ed77b2d571f38de97e578277175504466d8"
+    },
+    "summary": {
+      "MATCHED": 1,
+      "MISMATCH": 1,
+      "NOT_OBSERVED": 1,
+      "UNVERIFIED": 1
+    },
+    "rows": [
+      {
+        "line_id": "POSTER",
+        "status": "MATCHED",
+        "reason": "BOUND_TERMS_AGREE",
+        "operation_id": "3010772078593",
+        "transaction_hash": "005a7a492c7c8ef370d2ba3bb85935159e2625e0fe9c12f4dfbb4e1ef9ab40ac",
+        "ledger": 701,
+        "fields": [],
+        "observed_ledger": 701,
+        "differences": []
+      },
+      {
+        "line_id": "FLYER",
+        "status": "MISMATCH",
+        "reason": "BOUND_TERMS_DIFFER",
+        "operation_id": "3015067045889",
+        "transaction_hash": "545187d911061e8839ea4b6316a6bef135909d53f06ac9de1b9025310781261d",
+        "ledger": 702,
+        "fields": [
+          "amount"
+        ],
+        "observed_ledger": 702,
+        "differences": [
+          {
+            "field": "amount",
+            "planned": "2.5000000",
+            "observed": "2.0000000"
+          }
+        ]
+      },
+      {
+        "line_id": "BANNER",
+        "status": "NOT_OBSERVED",
+        "reason": "BOUND_LOCATOR_NOT_IN_SUPPLIED_WINDOW",
+        "operation_id": "3019362013185",
+        "transaction_hash": "fe8d44e4f6969d9d90a4452a95177a9aec7c14cb71ef96b2a57051be99969886",
+        "ledger": 703,
+        "fields": []
+      },
+      {
+        "line_id": "BADGE",
+        "status": "UNVERIFIED",
+        "reason": "NO_PRIOR_LOCATOR",
+        "operation_id": null,
+        "transaction_hash": null,
+        "ledger": null,
+        "fields": []
+      }
+    ],
+    "unassigned_successes": 1,
+    "limitation": "Local replay compares supplied TESTNET records only. Coverage and journal attribution are supplied, not independently authenticated. Absence in this window is not an unpaid verdict or a reason to resend."
+  },
+  "sha256": "63b6d9fdcde2e3eb11f8c6e7162748ae5afae9dda69098e31e6a3050f84c2b1f"
+}

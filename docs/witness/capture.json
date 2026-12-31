@@ -1,0 +1,32 @@
+{
+  "source_files": {
+    "account_audit.py": "27fc2532cd036ad56b6e0cf5898247f88e3dfd585798c83e424e5945586af263",
+    "audit.html": "4f910c146acca29620cea0ad637af7aa1faf75755c046b927602aa5a5b035db5",
+    "desk.js": "751cfcdb7e55041bd78198d0e2760d7e3c98f3e3bca8d6b0a1a787b550377b28",
+    "serve_audit.py": "7ce25ce1e939a95fcc61819de824c7f97aeb548e94ab5ba9bfcea56d6c0167eb",
+    "example-sdp-shape.csv": "84494b8b0c3eef4bf668be228cc9acd545f18a11b86bfbf2bac6e1a272606342"
+  },
+  "desktop": "1280x626",
+  "browser": "Chrome for Testing 159.0.8154.112; sandbox enabled",
+  "actual_live_attempt": true,
+  "transport": "Browser to loopback; Python HTTPS Testnet GET; default certificate checks. No external browser requests.",
+  "result": {
+    "MATCHED": 3
+  },
+  "receipt_sha256": "792b7fb1aceb99137bf94cca4b1c5bf675a6a9a61668a3e73a4de3d24c148e8c",
+  "clip_sha256": "29f1bfebf96114cb644007ca373e5d2a669c0d56c3161b2afa108e30eb129a68",
+  "coverage": {
+    "pages_read": 2,
+    "records_scanned": 4,
+    "unreadable_payments": 0,
+    "head": "27417104122699777",
+    "tail": "27417074057887745",
+    "retained_history_end": true,
+    "stop": "EMPTY_PAGE",
+    "scope": "Retained account operations only; direct payments only."
+  },
+  "prepared_fixture": "Public testnet operations mapped into current official SDP export headers; not a customer export.",
+  "duration": "29s; waiting time edited, no performance claim",
+  "browser_page_errors": [],
+  "external_browser_requests": []
+}

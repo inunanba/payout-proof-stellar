@@ -1,0 +1,44 @@
+{
+  "kind": "SYNTHETIC, local CPU only; no RPC, real customers, or transfers",
+  "python": "3.12.16",
+  "sizes": [
+    {
+      "csv_rows": 1000,
+      "observations": 990,
+      "expected_and_observed": {
+        "MATCHED": 970,
+        "UNVERIFIED": 10,
+        "MISMATCH": 10,
+        "FAILED_TX": 10
+      },
+      "samples_ms": [
+        37.83,
+        37.46,
+        36.77,
+        37.14,
+        37.38
+      ],
+      "median_ms": 37.38,
+      "input_sha256": "471498ae3e480020a8aca134ecb877c33498acd97295af9f629ababe4d4737be"
+    },
+    {
+      "csv_rows": 5000,
+      "observations": 4950,
+      "expected_and_observed": {
+        "MATCHED": 4850,
+        "UNVERIFIED": 50,
+        "MISMATCH": 50,
+        "FAILED_TX": 50
+      },
+      "samples_ms": [
+        200.37,
+        232.8,
+        184.07,
+        190.07,
+        185.31
+      ],
+      "median_ms": 190.07,
+      "input_sha256": "aa2ca3e8f04a8749c327239e82981c608bee21722cae74313e93e7cf654b5163"
+    }
+  ]
+}

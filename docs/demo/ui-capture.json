@@ -1,0 +1,166 @@
+{
+  "format": "payout-proof-screen-demo-v1",
+  "duration_note": "Edited original browser operations, not a real-time performance benchmark.",
+  "chromium": "159.0.8154.112",
+  "viewport": [
+    1280,
+    622
+  ],
+  "site_page_sha256": {
+    "index": "4dbfb3e50b4226305bf6fe620824ecd04a077acaf07329a21bcf670c3be272de",
+    "puzzle": "da9ebba61cef650dd1f00e0f072c62d067aa1e71a6fef81858c60e34a57f2922",
+    "lenses": "8ae0ee5733d4a3bb80a318cccc8ab935ad5e1e381d2b796a552276c6fc42cf27",
+    "csv": "bc6d2c2b5f4248fa06b958d4ad5d45a8e931c9499bca179560efa2d5e9687df7"
+  },
+  "video_sha256": "d3c985feb822d2ecae951c0912bc72b5653f435c7d68e6e2a6d5689f9a8dfcb4",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "8/1",
+        "nb_frames": "384"
+      }
+    ],
+    "format": {
+      "duration": "48.000000",
+      "size": "641154"
+    }
+  },
+  "live_result": "UNVERIFIED \u00b7 Could not read Horizon (network, browser access, or unreadable response). Saved replay is still available above. Do not infer an unpaid prize.",
+  "actual_live_get_paths": [
+    "/",
+    "/ledgers/6383543"
+  ],
+  "unexpected_requests": [],
+  "page_errors": [],
+  "export": {
+    "filename": "payout-proof-exceptions.json",
+    "bytes": 1747,
+    "sha256": "332ede95e5261e21cc40c21b8c369977dadbca1f5460c4369875c68fc940e837",
+    "exceptions": 1
+  },
+  "actions": [
+    {
+      "at_s": 0.0,
+      "event": "open index"
+    },
+    {
+      "at_s": 8.125,
+      "event": "click #cutB"
+    },
+    {
+      "at_s": 11.125,
+      "event": "click #live"
+    },
+    {
+      "at_s": 11.25,
+      "event": "live result: UNVERIFIED \u00b7 Could not read Horizon (network, browser access, or unreadable response). Saved replay is still available above. Do not infer an unpaid prize."
+    },
+    {
+      "at_s": 15.0,
+      "event": "open puzzle"
+    },
+    {
+      "at_s": 20.125,
+      "event": "type #ref = 7012"
+    },
+    {
+      "at_s": 21.5,
+      "event": "type #memo = AWARD/12"
+    },
+    {
+      "at_s": 23.625,
+      "event": "click #apply"
+    },
+    {
+      "at_s": 27.0,
+      "event": "open lenses"
+    },
+    {
+      "at_s": 27.875,
+      "event": "click [data-case=\"2\"]"
+    },
+    {
+      "at_s": 31.125,
+      "event": "click [data-case=\"4\"]"
+    },
+    {
+      "at_s": 35.0,
+      "event": "open csv"
+    },
+    {
+      "at_s": 37.0,
+      "event": "type 1 into final fractional digit of DEMO-01 amount"
+    },
+    {
+      "at_s": 39.375,
+      "event": "click #run"
+    },
+    {
+      "at_s": 40.5,
+      "event": "click #csvRows details summary"
+    },
+    {
+      "at_s": 44.125,
+      "event": "click #downloadReport"
+    },
+    {
+      "at_s": 44.25,
+      "event": "download completed: payout-proof-exceptions.json"
+    }
+  ],
+  "storyboard": [
+    {
+      "time": 6,
+      "frame": 48,
+      "marker": "01-cutoff-a",
+      "caption": "Cutoff A shows only two. The third receipt is outside this window."
+    },
+    {
+      "time": 9.25,
+      "frame": 74,
+      "marker": "02-cutoff-b",
+      "caption": "At cutoff B, the original third payment appears. The replay does not resend."
+    },
+    {
+      "time": 14,
+      "frame": 112,
+      "marker": "03-live",
+      "caption": "Live check: UNVERIFIED. A failed read is not evidence of nonpayment."
+    },
+    {
+      "time": 17,
+      "frame": 136,
+      "marker": "04-fiction-before",
+      "caption": "In this fictional batch, 60 XLM balances, but only 10 of 12 prizes match."
+    },
+    {
+      "time": 25.75,
+      "frame": 206,
+      "marker": "05-fiction-after",
+      "caption": "Now all 12 match. The total never changed; the evidence did."
+    },
+    {
+      "time": 33,
+      "frame": 264,
+      "marker": "06-four-lenses",
+      "caption": "Drop a page: missing evidence is not proof of a missed payment."
+    },
+    {
+      "time": 42,
+      "frame": 336,
+      "marker": "07-one-stroop",
+      "caption": "DEMO-01: 5.0000001 XLM planned, but only 5.0000000 XLM observed."
+    },
+    {
+      "time": 46.5,
+      "frame": 372,
+      "marker": "08-export",
+      "caption": "Check the original receipt. Do not rerun the batch."
+    }
+  ]
+}

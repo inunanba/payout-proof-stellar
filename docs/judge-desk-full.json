@@ -1,0 +1,73 @@
+{
+  "source": "judge-v5/index.html",
+  "source_sha256": "4dbfb3e50b4226305bf6fe620824ecd04a077acaf07329a21bcf670c3be272de",
+  "image": "docs/judge-desk-full.png",
+  "image_sha256": "1eadf9a980f97dcad07f88e06ce3c044318fea0157496a8b29542c87dfff4cb1",
+  "capture": "actual archived view, no network, scrollY=0, original pixels",
+  "viewport": [
+    1280,
+    912
+  ],
+  "device_scale_factor": 1,
+  "browser": "159.0.8154.112",
+  "archive": "A 2/3",
+  "live": "not checked",
+  "headings": [
+    {
+      "text": "Was every prize paid?",
+      "bounds": {
+        "x": 72,
+        "y": 98,
+        "width": 1136,
+        "height": 60.3125
+      }
+    },
+    {
+      "text": "The third prize is not visible yet.",
+      "bounds": {
+        "x": 92,
+        "y": 399.78125,
+        "width": 570.890625,
+        "height": 34.734375
+      }
+    },
+    {
+      "text": "One ledger window, two endings.",
+      "bounds": {
+        "x": 91,
+        "y": 521.78125,
+        "width": 459.734375,
+        "height": 34.734375
+      }
+    },
+    {
+      "text": "Do the pinned records still agree?",
+      "bounds": {
+        "x": 91,
+        "y": 912.84375,
+        "width": 460.03125,
+        "height": 34.734375
+      }
+    },
+    {
+      "text": "The decision, then its limits.",
+      "bounds": {
+        "x": 91,
+        "y": 1111.375,
+        "width": 1098,
+        "height": 34.734375
+      }
+    },
+    {
+      "text": "From a receipt to an independently repeatable result.",
+      "bounds": {
+        "x": 91,
+        "y": 1310.875,
+        "width": 1098,
+        "height": 34.734375
+      }
+    }
+  ],
+  "external_requests": [],
+  "page_errors": []
+}

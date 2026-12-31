@@ -1,0 +1,129 @@
+{
+  "provenance": "Constructed CSV references from bounded public Testnet reads; not a previously approved payout plan, not our issuance or cash.",
+  "cases": [
+    {
+      "id": "USDC-01",
+      "title": "Official Testnet USDC \u00b7 exact positive",
+      "csv": "line_id,destination,asset,issuer,amount,memo_required,memo_type,memo,transaction_hash,operation_id\r\nUSDC-01,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,USDC,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,1.9999999,no,none,,041303a50279e4b82ab2882c6f35486c9537eaf5042128a009e2291c7a40c361,27948859728625665\r\n",
+      "source": "GCNY72J2XWJKNS2U776BXK2MYRO5Z6FCTGVPYXCBHFJCHAPRBAYPGAAL",
+      "test_assets": [],
+      "operation_id": "27948859728625665",
+      "transaction_hash": "041303a50279e4b82ab2882c6f35486c9537eaf5042128a009e2291c7a40c361",
+      "declared": [
+        "MATCHED"
+      ],
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "amount": "1.9999999"
+      }
+    },
+    {
+      "id": "FAIL-01",
+      "title": "Official Testnet USDC \u00b7 failed attempt",
+      "csv": "line_id,destination,asset,issuer,amount,memo_required,memo_type,memo,transaction_hash,operation_id\r\nFAIL-01,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,USDC,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,20.0000000,no,none,,8cd17012b7661959f4f463d3655da2dab15c8511c6cf53e88ace3ded6a48632a,27362884455518209\r\n",
+      "source": "GAYF33NNNMI2Z6VNRFXQ64D4E4SF77PM46NW3ZUZEEU5X7FCHAZCMHKU",
+      "test_assets": [],
+      "operation_id": "27362884455518209",
+      "transaction_hash": "8cd17012b7661959f4f463d3655da2dab15c8511c6cf53e88ace3ded6a48632a",
+      "declared": [
+        "FAILED_TX"
+      ],
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "amount": "20.0000000"
+      }
+    },
+    {
+      "id": "MUX-01",
+      "title": "M recipient \u00b7 correct routing, unexpected USDC issuer",
+      "csv": "line_id,destination,asset,issuer,amount,memo_required,memo_type,memo,transaction_hash,operation_id\r\nMUX-01,MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6KICU,USDC,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,260.6100000,no,none,,ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49,27969733269692417\r\n",
+      "source": "GBBWXIK6RYUFQ4RBPUK2R3EOJILWD3TXABFDUPGMOSU27TLKC2EFH6I4",
+      "test_assets": [],
+      "operation_id": "27969733269692417",
+      "transaction_hash": "ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49",
+      "declared": [
+        "MISMATCH"
+      ],
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6KICU",
+        "amount": "260.6100000"
+      }
+    },
+    {
+      "id": "MUX-02",
+      "title": "M recipient \u00b7 different ID and unexpected issuer",
+      "csv": "line_id,destination,asset,issuer,amount,memo_required,memo_type,memo,transaction_hash,operation_id\r\nMUX-02,MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6OYTU,USDC,GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5,260.6100000,no,none,,ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49,27969733269692417\r\n",
+      "source": "GBBWXIK6RYUFQ4RBPUK2R3EOJILWD3TXABFDUPGMOSU27TLKC2EFH6I4",
+      "test_assets": [],
+      "operation_id": "27969733269692417",
+      "transaction_hash": "ca4573c6571e6c444a43f5832540f5bda931e2cb51ac861b5a13c3b0e1b8fa49",
+      "declared": [
+        "MISMATCH"
+      ],
+      "intended": {
+        "asset": "USDC",
+        "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+        "destination": "MAI6RTDRFHNIJ2UQQNS4H4HLE2JRDATZHEY5A5OSL2YP3VHDBS7NUAAAAAACUOOE6OYTU",
+        "amount": "260.6100000"
+      }
+    },
+    {
+      "id": "TOKEN-01",
+      "title": "Custom Testnet TOKEN \u00b7 explicitly allowlisted pair",
+      "csv": "line_id,destination,asset,issuer,amount,memo_required,memo_type,memo,transaction_hash,operation_id\r\nTOKEN-01,GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2,TOKEN,GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ,100.0000000,no,none,,eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb,27969952313008133\r\n",
+      "source": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+      "test_assets": [
+        {
+          "code": "TOKEN",
+          "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ"
+        }
+      ],
+      "operation_id": "27969952313008133",
+      "transaction_hash": "eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+      "declared": [
+        "MATCHED"
+      ],
+      "intended": {
+        "asset": "TOKEN",
+        "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "destination": "GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2",
+        "amount": "100.0000000"
+      }
+    },
+    {
+      "id": "TOKEN-02",
+      "title": "Custom Testnet TOKEN \u00b7 default policy refuses unlisted pair",
+      "csv": "line_id,destination,asset,issuer,amount,memo_required,memo_type,memo,transaction_hash,operation_id\r\nTOKEN-02,GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2,TOKEN,GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ,100.0000000,no,none,,eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb,27969952313008133\r\n",
+      "source": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+      "test_assets": [],
+      "operation_id": "27969952313008133",
+      "transaction_hash": "eef8a87b8b69e6758e478f6b37767d3202504e11b1d16dd572c96219bee4a9eb",
+      "declared": [
+        "UNVERIFIED"
+      ],
+      "intended": {
+        "asset": "TOKEN",
+        "issuer": "GAMWABVYUTLPP4YUWBYYX6DDQRQU72SHCWCARQP2MCP2A5D4HME3GUHJ",
+        "destination": "GD3LPQC3P5HXR2SH45PS2L3745LVIF3HXJBMRQFTOG3RFI2LHY4DNQO2",
+        "amount": "100.0000000"
+      }
+    }
+  ],
+  "cap84": {
+    "operation_id": "27969724679802881",
+    "transaction_hash": "5eafe973048d1d467faa00eabb6fe77b2fe608c284b07a3c3a6140f745f152eb",
+    "effect_id": "0027969724679802881-0000000002",
+    "recipient_w": "WAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUIAAAAAAAAAIP6ZI2Y",
+    "wrong_w": "WAF4XDQEIUQZZZ3LSJTRRNPTDSACTJ6P5Q6JMM6CY52VBTDMAGPUIAAAAAAAAAIP65YLY",
+    "debit_contract": "CBKKEXUYGZJB6A6UIUE3WEUKCETGSIF6NCH4277Q2NTEHONMHULPEMVD",
+    "amount": "240.0000000",
+    "asset": "USDC",
+    "issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+  }
+}

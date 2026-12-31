@@ -1,0 +1,85 @@
+{
+  "status": "FINAL_VERIFIED",
+  "files_sha256": {
+    "README.md": "a83d4ae179e3e5897fd9b307745e6b14d225b6746e51a9af44d3684043309145",
+    "review.py": "0aa84fbbda6b1676c01aa97d212e487a925f141ca4319a43018fa1f955303a9b",
+    "team-proof-v1/team_proof.py": "206f8159a90c1af61b0dd49e5b3f613773e6f10b8482cff5e05ce99e8a213d45",
+    "team-proof-v1/test_team_proof.py": "31d5e1d358bc597775a1282af8a1a5ff5cf664eb544ab993155df070f2ac6157",
+    "team-proof-v1/journal.json": "43e66ca28a3b5c000b230c507a3257cbfd2e05330f72b7f5ea8e2b2f8d57dac9",
+    "team-proof-v1/as-executed-v1.csv": "ac06ed19f6267fdc68a121a64c9d9201b71b0bc384f0beb034f07c3269a5c670",
+    "team-proof-v1/archived-team.json": "b851692e43454e0d33d7689353e4a8a8c0f8fea1c61ea0324d3a3f6363bbf1ba"
+  },
+  "frozen_files_exactly_matched_clean_copy": 7,
+  "logs": {
+    "final": "STAGE A | offline examples and regression suite; not live team evidence\n----------------------------------------------------------------------\nRan 31 tests in 0.699s\n\nOK\nPAYOUT PROOF   /   FICTIONAL DATA   /   NO CONNECTION OR TRANSFERS\n\n01  As of ledger 4102\n    REVIEW \n    AWARD-01   MATCHED\n    AWARD-02   MATCHED\n    AWARD-03   NOT_OBSERVED\n\n02  One extra zero\n    UNVERIFIED APPROVAL_MISMATCH\n\n03  Read outage\n    UNVERIFIED SOURCE_UNAVAILABLE\n\n04  Original list, fresh read at ledger 4103\n    RECONCILED \n    AWARD-01   MATCHED\n    AWARD-02   MATCHED\n    AWARD-03   MATCHED\n\nRe-read the evidence, never resend. Matches are not proof of bank credit.\n----------------------------------------------------------------------\nRan 27 tests in 0.177s\n\nOK\nARCHIVED TESTNET EXAMPLE ONLY: ledger 6271699; 30 operations; 29 transactions (27 successful, 2 failed).\nNo fresh Horizon read, team-owned transfer, real award, or bank credit was verified by this replay.\nARCHIVED TEAM TESTNET (NOT LIVE): A: 2/3, B: 3/3\nSTAGE B | NEW live GET-only team TESTNET recheck | 2026-12-22T12:18:16+00:00\nIndependent questions: Which version? Which operation? Was the read complete?\n  DEMO-01 | 5.0000000 test XLM | 43NYLGME | text:ORBIT-01\n  DEMO-02 | 5.0000000 test XLM | 43NYLGME | id:2026122201\n  DEMO-03 | 1.0000000 test XLM | TSP5A3WF | none:(none)\nTwo 5-XLM lines go to the same account. Equal amounts are not interchangeable receipts.\nA @ 6383541 | DEMO-01: MATCH | DEMO-02: MATCH | DEMO-03: NOT YET OBSERVED\nB @ 6383543 | DEMO-01: MATCH | DEMO-02: MATCH | DEMO-03: MATCH\nCoverage (includes failed ops and unrelated operations; six closed ledgers):\n{\"6383538\":{\"asc_pages\":[44,0],\"desc_pages\":[44,0],\"operations\":44},\"6383539\":{\"asc_pages\":[32,0],\"desc_pages\":[32,0],\"operations\":32},\"6383540\":{\"asc_pages\":[35,0],\"desc_pages\":[35,0],\"operations\":35},\"6383541\":{\"asc_pages\":[100,20,0],\"desc_pages\":[100,20,0],\"operations\":120},\"6383542\":{\"asc_pages\":[78,0],\"desc_pages\":[78,0],\"operations\":78},\"6383543\":{\"asc_pages\":[53,0],\"desc_pages\":[53,0],\"operations\":53}}\nDEMO-01: op 27417091237756929 / https://horizon-testnet.stellar.org/transactions/610c61794bb53d6a565d5eb6f206f1985b92c25b986b02f7d63ed5dc8af4f1c6\nDEMO-02: op 27417095532744705 / https://horizon-testnet.stellar.org/transactions/a2bca734e065433aeae9228007389c54cb784d959b032ac02252ebcee03ef93a\nDEMO-03: op 27417104122699777 / https://horizon-testnet.stellar.org/transactions/75e3cbaabb3a153fe8cb7870a70d02d8ac1f910ad9f8d25a522f26ab97caab1c\nAction: all 3 test operations match at B. File this comparison; do not send again.\nAs-executed manifest, not proof of advance authorization, real money or exchange credit.\n",
+    "dns": "STAGE A | offline examples and regression suite; not live team evidence\n----------------------------------------------------------------------\nRan 31 tests in 0.460s\n\nOK\nPAYOUT PROOF   /   FICTIONAL DATA   /   NO CONNECTION OR TRANSFERS\n\n01  As of ledger 4102\n    REVIEW \n    AWARD-01   MATCHED\n    AWARD-02   MATCHED\n    AWARD-03   NOT_OBSERVED\n\n02  One extra zero\n    UNVERIFIED APPROVAL_MISMATCH\n\n03  Read outage\n    UNVERIFIED SOURCE_UNAVAILABLE\n\n04  Original list, fresh read at ledger 4103\n    RECONCILED \n    AWARD-01   MATCHED\n    AWARD-02   MATCHED\n    AWARD-03   MATCHED\n\nRe-read the evidence, never resend. Matches are not proof of bank credit.\n----------------------------------------------------------------------\nRan 27 tests in 0.137s\n\nOK\nARCHIVED TESTNET EXAMPLE ONLY: ledger 6271699; 30 operations; 29 transactions (27 successful, 2 failed).\nNo fresh Horizon read, team-owned transfer, real award, or bank credit was verified by this replay.\nARCHIVED TEAM TESTNET (NOT LIVE): A: 2/3, B: 3/3\nSTAGE B | NEW live GET-only team TESTNET recheck | 2026-12-22T12:17:45+00:00\nUNVERIFIED: transport failure reading /: <urlopen error simulated DNS unavailability> | Keep status open. Retry read; do not mark unpaid or resend.\n",
+    "changed": "EXCEPTION: manifest bytes differ from the independently retained as-executed version | Compare frozen records; never send automatically.\n",
+    "intermediate": "STAGE A | offline examples and regression suite; not live team evidence\n----------------------------------------------------------------------\nRan 31 tests in 0.531s\n\nOK\nPAYOUT PROOF   /   FICTIONAL DATA   /   NO CONNECTION OR TRANSFERS\n\n01  As of ledger 4102\n    REVIEW \n    AWARD-01   MATCHED\n    AWARD-02   MATCHED\n    AWARD-03   NOT_OBSERVED\n\n02  One extra zero\n    UNVERIFIED APPROVAL_MISMATCH\n\n03  Read outage\n    UNVERIFIED SOURCE_UNAVAILABLE\n\n04  Original list, fresh read at ledger 4103\n    RECONCILED \n    AWARD-01   MATCHED\n    AWARD-02   MATCHED\n    AWARD-03   MATCHED\n\nRe-read the evidence, never resend. Matches are not proof of bank credit.\n----------------------------------------------------------------------\nRan 24 tests in 0.175s\n\nOK\nARCHIVED TESTNET EXAMPLE ONLY: ledger 6271699; 30 operations; 29 transactions (27 successful, 2 failed).\nNo fresh Horizon read, team-owned transfer, real award, or bank credit was verified by this replay.\nSTAGE B | NEW live GET-only team TESTNET recheck | 2026-12-22T12:16:32+00:00\nUNVERIFIED: time budget exhausted | Keep status open. Retry read; do not mark unpaid or resend.\n"
+  },
+  "exit_codes": {
+    "final": 0,
+    "forced_dns": 2,
+    "changed_five_to_fifty": 1,
+    "intermediate_timeout": 2
+  },
+  "live_start_jst": "2026-12-22 21:18:16+09:00",
+  "live_log_last_write_jst": "2026-12-22 21:20:52.506+09:00",
+  "observed_live_elapsed_approx_sec": 156,
+  "elapsed_method": "Timestamp at Stage B entry versus final output file mtime, near seconds; not a stopwatch benchmark.",
+  "stage_a_regressions": 31,
+  "stage_b_regressions": 27,
+  "files_sha256_note": "Historical verification of seven files before an optional visual replay paragraph was added to the root README. These digests describe that earlier snapshot, not the current release README or launcher; no underlying evidence or verifier data changed.",
+  "root_independent_public_read": {
+    "ledgers": [
+      {
+        "sequence": 6383537,
+        "hash": "a3c6dadb3d200e9f76760b3d4467da9346266441f1025f7ffc327ebcd26165a8",
+        "closed_at": "2026-12-22T12:09:02Z"
+      },
+      {
+        "sequence": 6383541,
+        "hash": "a71be672e4d4835614b3be69389093ff675b1d40d278de0a749f7e6b23987467",
+        "closed_at": "2026-12-22T12:09:22Z"
+      },
+      {
+        "sequence": 6383543,
+        "hash": "58494b65b624b2caec44a87db09ca3631da5ea9bb6dcb14db0daba498c1197eb",
+        "closed_at": "2026-12-22T12:09:32Z"
+      }
+    ],
+    "asc": {
+      "order": "asc",
+      "ids": [
+        "27417074057887745",
+        "27417091237756929",
+        "27417095532744705",
+        "27417104122699777"
+      ],
+      "page_counts": [
+        4,
+        0
+      ]
+    },
+    "desc": {
+      "order": "desc",
+      "ids": [
+        "27417104122699777",
+        "27417095532744705",
+        "27417091237756929",
+        "27417074057887745"
+      ],
+      "page_counts": [
+        4,
+        0
+      ]
+    }
+  },
+  "root_independent_transactions": "All 3 exact tx+single operation GET HTTP200: 6383539/540/542; hashes and operation IDs, source/receiver native 5/5/1, memo text/ID/none, successful match. No signing or transmission.",
+  "root_independent_offline": "Root separate reconstructed candidate, 27 new and 31 existing unittest both OK.",
+  "root_visual_replay": {
+    "checks": 7,
+    "sha256": "236a87c49bf65459377aba091bf678003f954ef9efbf32cc1c6466a3b31eeb3e",
+    "browser": false,
+    "liveRead": false
+  }
+}

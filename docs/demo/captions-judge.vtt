@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+An organizer has three prizes to verify on Stellar’s test network.
+
+00:00:04.000 --> 00:00:08.000
+At the first ledger cutoff, only two of the expected payments are visible.
+
+00:00:08.000 --> 00:00:11.000
+Move to a later ledger to find the third original payment.
+
+00:00:11.000 --> 00:00:15.000
+The browser could not read the public API here, so the result stays unverified.
+
+00:00:15.000 --> 00:00:21.000
+Our Python command successfully read all pages from six closed Testnet ledgers.
+
+00:00:21.000 --> 00:00:27.000
+All three payments match at the later cutoff. These are existing test payments.
+
+00:00:27.000 --> 00:00:32.000
+Twelve prizes total 60 XLM. Ten of their individual payment references match.
+
+00:00:32.000 --> 00:00:36.000
+Change the payment reference and memo in the simulated data.
+
+00:00:36.000 --> 00:00:39.000
+All twelve now match, although the amount sent is still 60 XLM.
+
+00:00:39.000 --> 00:00:43.000
+Look at how the total and the list of transaction memos can miss different problems.
+
+00:00:43.000 --> 00:00:47.000
+If a page of the history is missing, the reviewer cannot conclude someone was unpaid.
+
+00:00:47.000 --> 00:00:51.000
+Change one expected amount by 0.0000001 XLM.
+
+00:00:51.000 --> 00:00:56.000
+The original record shows 5 XLM. The edited spreadsheet expects 5.0000001 XLM.
+
+00:00:56.000 --> 00:00:58.000
+Export the row that needs review.
+
+00:00:58.000 --> 00:01:00.000
+Check the receipt before taking further action.

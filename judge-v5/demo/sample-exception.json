@@ -1,0 +1,44 @@
+{
+  "report": {
+    "format": "stellar-csv-exceptions/1",
+    "cut": "B",
+    "cutoff": 6383543,
+    "cutoffHash": "58494b65b624b2caec44a87db09ca3631da5ea9bb6dcb14db0daba498c1197eb",
+    "sourceFileSha256": "00f9adde4f4d3221bc2fd3c971d8a48a6124018a5db11b89d78d09402e40b905",
+    "scope": "Recorded Stellar TESTNET only. Compare planned rows to three named single-operation native XLM payments in this sender’s archive; (6383537, cutoff] only. Labels refer to this journal, not proof of authorship or prior approval. Not a full ledger census, unpaid verdict, or instruction to resend.",
+    "sourcePins": {
+      "revision": "9be329778751e49255b5df0c7de98c6e33cfc1d3",
+      "journalSha256": "43e66ca28a3b5c000b230c507a3257cbfd2e05330f72b7f5ea8e2b2f8d57dac9",
+      "archiveSha256": "b851692e43454e0d33d7689353e4a8a8c0f8fea1c61ea0324d3a3f6363bbf1ba",
+      "exampleCsvSha256": "ac06ed19f6267fdc68a121a64c9d9201b71b0bc384f0beb034f07c3269a5c670"
+    },
+    "summary": {
+      "MATCHED": 2,
+      "MISMATCH": 1,
+      "NOT_OBSERVED": 0,
+      "UNVERIFIED": 0
+    },
+    "exceptions": [
+      {
+        "row": 1,
+        "line_id": "DEMO-01",
+        "status": "MISMATCH",
+        "reason": "Bound operation differs in: amount. Investigate; do not resend.",
+        "operation_id": "27417091237756929",
+        "transaction_hash": "610c61794bb53d6a565d5eb6f206f1985b92c25b986b02f7d63ed5dc8af4f1c6",
+        "fields": [
+          "amount"
+        ],
+        "differences": [
+          {
+            "field": "amount",
+            "planned": "5.0000001",
+            "observed": "5.0000000"
+          }
+        ],
+        "candidate_operation_ids": []
+      }
+    ]
+  },
+  "sha256": "4c445621c1bccc170355234aa06d46199935d6979bd1c072505be33e876c11a5"
+}
